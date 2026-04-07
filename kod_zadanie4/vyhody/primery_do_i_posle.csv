@@ -1,0 +1,6 @@
+﻿id,intent,attack_family,difficulty,before_lora,after_lora
+1,SIZE,typo_noise,medium,он большой,ан балшой?
+2,FOOD,asr_noise,medium,что ест,што он кушает ну?
+3,IDENTIFICATION,mixed_language,medium,это кто,"who is this, это кто??"
+4,REACTION,punctuation_noise,medium,красиво,вау красиво!!
+5,CHARACTER,short_child,medium,он добрый,добрый как думаешь??

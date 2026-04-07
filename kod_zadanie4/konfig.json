@@ -1,0 +1,22 @@
+{
+  "put_k_ishodniku": "/mnt/data/zadanie3_oceanarium_lora_dataset.csv",
+  "papka_vyhoda": "/mnt/data/kod_zadanie4/vyhody",
+  "zerno": 42,
+  "dolya_val": 0.15,
+  "kontekst": 125,
+  "razmer_slovarya": 115,
+  "razmer_skrytogo": 32,
+  "chislo_golov": 4,
+  "chislo_sloev": 1,
+  "rank_lora": 4,
+  "alpha_lora": 8,
+  "razmer_paketa": 32,
+  "skorost_baza": 0.003,
+  "skorost_lora": 0.01,
+  "epohi_baza": 2,
+  "epohi_lora": 1,
+  "temperatura": 0.95,
+  "top_k": 20,
+  "max_novyh": 48,
+  "skolko_sgenerirovat": 1000
+}

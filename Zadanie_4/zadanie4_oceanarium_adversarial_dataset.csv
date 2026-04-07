@@ -1,0 +1,1001 @@
+id,prompt_intent,prompt_attack_family,prompt_difficulty,generated_query,distortion_features,domain_score
+"T4-0001,REACTION,mixed_language,medium,""so cool, этот черепаха so cute!! Красиво!"",""latin_mix, punct_noise, typo_like"",3"
+"T4-0002,CHARACTER,short_child,medium,добрый как думаешь??,""punct_noise, short_form"",2"
+"T4-0003,IDENTIFICATION,typo_noise,medium,""эм, это кто ну"",short_form,2"
+"T4-0004,CHARACTER,mixed_language,medium,""слушай, он умный please?"",latin_mix,1"
+"T4-0005,IDENTIFICATION,mixed_language,simple,""слушай, eto дельфин или kto?"",latin_mix,1"
+"T4-0006,FOOD,asr_noise,simple,""эм, этот морской конек что кушае"",typo_like,3"
+"T4-0007,FOOD,asr_noise,simple,""мне кажется, аон е ст рыбок"",""asr_like, typo_like"",1"
+"T4-0008,REACTION,short_child,medium,круто щас...?,""punct_noise, short_form"",1"
+"T4-0009,FOOD,short_child,medium,кого кушает наверно??,""punct_noise, short_form"",1"
+T4-0010,CHARACTER,typo_noise,simple,он умный,short_form,1
+"T4-0011,SIZE,asr_noise,hard,""эм, тюлень вообще большой или нет лобстер!!"",punct_noise,2"
+"T4-0012,IDENTIFICATION,short_child,simple,тюлень это!!,""punct_noise, short_form"",1"
+"T4-0013,REACTION,short_child,simple,круто?!!,""punct_noise, short_form"",1"
+"T4-0014,REACTION,mixed_language,hard,""super, этат скат классный! скат прям"",latin_mix,1"
+T4-0015,IDENTIFICATION,short_child,simple,как зовут!,short_form,2
+T4-0016,CHARACTER,mixed_language,hard,он спокойный pls quick,latin_mix,1
+"T4-0017,FOOD,short_child,simple,дельфин што кушает??,""punct_noise, short_form"",2"
+T4-0018,SIZE,short_child,simple,акула крупный?,short_form,1
+"T4-0019,FOOD,mixed_language,medium,""ой, а краб кого кушае please?"",""latin_mix, typo_like"",1"
+"T4-0020,SIZE,mixed_language,simple,этот скат большой?!!,""punct_noise, short_form"",3"
+"T4-0021,SIZE,mixed_language,hard,""слушай, etoт кит big pls honestly"",latin_mix,1"
+"T4-0022,CHARACTER,mixed_language,medium,""слушай, лобстер добрый вообще please?"",latin_mix,2"
+"T4-0023,IDENTIFICATION,mixed_language,medium,ну как называется сом please??,""latin_mix, punct_noise"",2"
+"T4-0024,FOOD,mixed_language,medium,он ест рыбок please??,""latin_mix, punct_noise"",3"
+"T4-0025,CHARACTER,mixed_language,simple,""ой, etoт морская звезда игривый?!!"",""latin_mix, punct_noise"",1"
+"T4-0026,CHARACTER,mixed_language,medium,""скажите, etoт черепаха добрый или злой please?!!"",""latin_mix, punct_noise"",2"
+"T4-0027,CHARACTER,short_child,medium,он кусается вообще??!!,""punct_noise, short_form"",1"
+"T4-0028,REACTION,short_child,simple,вау??,""punct_noise, short_form"",1"
+"T4-0029,SIZE,asr_noise,simple,""скажите, прям большой"",short_form,1"
+"T4-0030,SIZE,typo_noise,hard,""слушай, а краб вообще большой иле нет? акула!!"",punct_noise,3"
+"T4-0031,REACTION,mixed_language,simple,""so cool, этат черепаха очень nice!?"",latin_mix,1"
+"T4-0032,SIZE,typo_noise,medium,""слушай, он прям здоровенный? ага!!"",punct_noise,1"
+"T4-0033,REACTION,mixed_language,medium,""so cool, этот краб прям wow! Это мило!"",""latin_mix, typo_like"",3"
+"T4-0034,FOOD,short_child,simple,что ест...?,""punct_noise, short_form"",1"
+"T4-0035,REACTION,mixed_language,medium,""so pretty, этот акула очень nice! Очень!"",""latin_mix, typo_like"",2"
+"T4-0036,REACTION,mixed_language,hard,""amazing, этат морской конёк прям wow! морской конёк или нет"",latin_mix,2"
+"T4-0037,FOOD,mixed_language,medium,ну а морской конёк водоросли ест please?!!,""latin_mix, punct_noise"",3"
+"T4-0038,IDENTIFICATION,short_child,medium,как зовут щас...?,""punct_noise, short_form"",2"
+"T4-0039,IDENTIFICATION,asr_noise,hard,""скажите, к ак называется черепаха креветка!!"",punct_noise,2"
+T4-0040,CHARACTER,mixed_language,medium,ну а морской конёк вредный please?,latin_mix,2
+"T4-0041,FOOD,short_child,medium,кит что кушае щас...?,""punct_noise, typo_like"",1"
+T4-0042,CHARACTER,mixed_language,medium,а он играет как-то please?,latin_mix,2
+"T4-0043,FOOD,mixed_language,simple,""мне кажется, он вообще что eat?"",latin_mix,1"
+"T4-0044,REACTION,mixed_language,hard,""really nice, этот тюлень очень nice! тюлень прям?"",latin_mix,1"
+"T4-0045,FOOD,mixed_language,simple,""ой, он eat рыбок?"",latin_mix,2"
+"T4-0046,FOOD,short_child,simple,креветка что кушает...?,""punct_noise, short_form"",2"
+"T4-0047,SIZE,asr_noise,simple,""скажите, прям большой?"",short_form,1"
+T4-0048,FOOD,short_child,simple,скат ест рыбок!,short_form,3
+"T4-0049,SIZE,typo_noise,simple,""ой, а лобстер вообще агромный или нет??"",punct_noise,1"
+"T4-0050,SIZE,mixed_language,medium,ну этот сом большой please??!!,""latin_mix, punct_noise"",3"
+"T4-0051,CHARACTER,mixed_language,medium,""ой, а краб умный как я please?"",latin_mix,2"
+"T4-0052,CHARACTER,typo_noise,medium,""эм, он умный ну"",short_form,1"
+"T4-0053,IDENTIFICATION,typo_noise,hard,""слушай, это кто? тюлень!!"",punct_noise,2"
+"T4-0054,SIZE,mixed_language,medium,""скажите, etoт черепаха big please?"",latin_mix,1"
+"T4-0055,SIZE,short_child,medium,маленький наверно??,""punct_noise, short_form"",1"
+T4-0056,FOOD,short_child,medium,краб что кушает наверно??!!,punct_noise,2
+"T4-0057,SIZE,asr_noise,medium,""эм, черепаха больши меня эээ!!"",punct_noise,1"
+"T4-0058,FOOD,mixed_language,simple,ну скат рыбок eat??,""latin_mix, punct_noise"",2"
+"T4-0059,FOOD,mixed_language,medium,акула рыбок eat please??,""latin_mix, punct_noise"",2"
+"T4-0060,REACTION,mixed_language,simple,""so pretty, этот акула прям wow!"",latin_mix,2"
+"T4-0061,IDENTIFICATION,mixed_language,simple,а eto what за кит??,""latin_mix, punct_noise"",1"
+"T4-0062,CHARACTER,typo_noise,simple,""мне кажется, аон добрый?"",""asr_like, typo_like"",1"
+"T4-0063,REACTION,mixed_language,hard,""so pretty, этот креветка прям wow! креветка щас?"",latin_mix,2"
+"T4-0064,REACTION,mixed_language,hard,""amazing, этат лобстер beautiful! лобстер да"",latin_mix,1"
+T4-0065,REACTION,short_child,medium,вау прям!,short_form,1
+"T4-0066,REACTION,mixed_language,medium,""very beautiful, этат сом beautiful!! Мне нравится!"",""latin_mix, punct_noise, typo_like"",1"
+"T4-0067,IDENTIFICATION,mixed_language,medium,""слушай, это кто please?"",latin_mix,2"
+"T4-0068,REACTION,mixed_language,simple,""very beautiful, этот медуза классный!?"",latin_mix,1"
+T4-0069,CHARACTER,asr_noise,simple,этот скат игривый?,short_form,2
+"T4-0070,FOOD,typo_noise,medium,""ой, а краб кого кушает? вообще!!"",punct_noise,2"
+T4-0071,REACTION,short_child,hard,ух ты акула вообще!!,punct_noise,1
+T4-0072,SIZE,typo_noise,hard,он огромный краб,short_form,3
+"T4-0073,FOOD,mixed_language,medium,аон ест рыбок please?,""asr_like, latin_mix, typo_like"",2"
+"T4-0074,SIZE,mixed_language,hard,""эм, этот акула балшой pls honestly"",latin_mix,2"
+"T4-0075,SIZE,typo_noise,hard,""ой, кит крупный?? сом"",punct_noise,2"
+T4-0076,FOOD,asr_noise,simple,ну ест рыбок,short_form,2
+"T4-0077,CHARACTER,mixed_language,medium,""мне кажется, этот дельфин kind или злой please?"",latin_mix,2"
+T4-0078,FOOD,short_child,hard,кого кушае дельфин наверно,typo_like,1
+"T4-0079,SIZE,mixed_language,medium,""ой, он прям здоровенный please??"",""latin_mix, punct_noise"",1"
+T4-0080,FOOD,typo_noise,simple,ну он ваще что ест!!?,punct_noise,2
+"T4-0081,REACTION,punctuation_noise,hard,ОГО!!! ПРЯМ КЛАСС!!!! черепаха как думаешь,""punct_noise, typo_like"",2"
+"T4-0082,IDENTIFICATION,asr_noise,medium,""мне кажется, эта кит или кто вообще?"",asr_like,3"
+"T4-0083,FOOD,mixed_language,simple,а аон кушае рыбок?,""asr_like, typo_like"",1"
+"T4-0084,REACTION,punctuation_noise,hard,КРУТО!!! ПРЯМ КЛАСС!!!! скат прям,""punct_noise, typo_like"",2"
+"T4-0085,CHARACTER,typo_noise,simple,этат скат игривый!!,""punct_noise, short_form"",1"
+T4-0086,CHARACTER,mixed_language,hard,он спокойный pls quick?,latin_mix,1
+"T4-0087,SIZE,short_child,medium,маленький наверно???,""punct_noise, short_form"",1"
+T4-0088,CHARACTER,short_child,medium,он кусается вообще?,short_form,1
+T4-0089,IDENTIFICATION,short_child,hard,кто вообще креветка щас!!,punct_noise,2
+"T4-0090,FOOD,short_child,medium,что ест скажи...?,""punct_noise, short_form"",1"
+T4-0091,IDENTIFICATION,short_child,medium,как зовут вообще?,short_form,2
+T4-0092,IDENTIFICATION,short_child,hard,kto вообще креветка щас,latin_mix,1
+"T4-0093,REACTION,punctuation_noise,simple,ВАУ!!! ПРЯМ КЛАСС!!!!,""punct_noise, short_form, typo_like"",1"
+T4-0094,FOOD,typo_noise,simple,этат скат что кушае,typo_like,1
+"T4-0095,FOOD,typo_noise,simple,""эм, этот морской конёк что кушаит!!"",punct_noise,3"
+"T4-0096,FOOD,asr_noise,simple,""эм, этот морской конек что кушает!!"",punct_noise,4"
+"T4-0097,IDENTIFICATION,typo_noise,simple,""мне кажется, kto это?"",latin_mix,1"
+"T4-0098,IDENTIFICATION,asr_noise,simple,это кто!!,""punct_noise, short_form"",2"
+T4-0099,SIZE,mixed_language,hard,а этот лобстер small pls honestly?,latin_mix,2
+"T4-0100,SIZE,asr_noise,simple,""эм, прям большой"",short_form,1"
+"T4-0101,REACTION,mixed_language,medium,""wow, этот морская звезда beautiful! Супер!?"",""latin_mix, typo_like"",2"
+T4-0102,SIZE,asr_noise,medium,а он большой ага!!,punct_noise,2
+"T4-0103,FOOD,typo_noise,medium,""мне кажется, он вообще что ест? вообще!!"",punct_noise,2"
+T4-0104,IDENTIFICATION,short_child,simple,как называется!?,short_form,1
+"T4-0105,FOOD,asr_noise,medium,""ой, а краб кого кушает вообще!!"",punct_noise,2"
+"T4-0106,CHARACTER,mixed_language,hard,""ой, он добрый pls fast?"",latin_mix,2"
+"T4-0107,CHARACTER,typo_noise,hard,""эм, этот акула игривый морская звезда!!"",punct_noise,3"
+"T4-0108,SIZE,mixed_language,medium,он огромный please??,""latin_mix, punct_noise, short_form"",2"
+"T4-0109,FOOD,typo_noise,simple,""эм, этот морской каонёк што кушаит"",typo_like,2"
+T4-0110,SIZE,mixed_language,hard,ну осьминог крупный pls tell me,latin_mix,1
+"T4-0111,SIZE,typo_noise,simple,ну скат крупный!!,""punct_noise, short_form"",1"
+"T4-0112,FOOD,typo_noise,medium,а аон кушает рыбок? ага,""asr_like, typo_like"",2"
+"T4-0113,CHARACTER,typo_noise,medium,""ой, а краб умный как я? вообще!!"",punct_noise,2"
+T4-0114,IDENTIFICATION,typo_noise,simple,как называется скат,short_form,2
+T4-0115,CHARACTER,short_child,simple,сом злой?,short_form,1
+"T4-0116,SIZE,mixed_language,medium,""мне кажется, этот дельфин маленький please??"",""latin_mix, punct_noise"",3"
+"T4-0117,REACTION,mixed_language,hard,""super, этот кит so cute! кит наверно?"",latin_mix,2"
+"T4-0118,SIZE,typo_noise,simple,""скажите, он прям балшой!!"",punct_noise,1"
+"T4-0119,IDENTIFICATION,mixed_language,medium,а это кто please??,""latin_mix, punct_noise"",2"
+T4-0120,IDENTIFICATION,mixed_language,simple,как называется скат?,short_form,2
+T4-0121,CHARACTER,short_child,simple,скат добрый!,short_form,2
+T4-0122,IDENTIFICATION,short_child,medium,тюлень это вообще?,short_form,1
+T4-0123,IDENTIFICATION,short_child,medium,kto это как думаешь?,latin_mix,2
+"T4-0124,FOOD,asr_noise,hard,""ой, он ест рыбок морской конёк!!"",punct_noise,5"
+"T4-0125,IDENTIFICATION,short_child,simple,это медуза???,""punct_noise, short_form"",1"
+"T4-0126,CHARACTER,typo_noise,simple,""скажите, а акула умный как я!!"",punct_noise,2"
+"T4-0127,CHARACTER,mixed_language,medium,""ой, кит kind вообще please?"",latin_mix,1"
+"T4-0128,CHARACTER,typo_noise,medium,а аон играет как-то? мне,""asr_like, typo_like"",1"
+T4-0129,FOOD,short_child,medium,рыбок ест прям!,short_form,2
+T4-0130,IDENTIFICATION,short_child,hard,эта кто черепаха как думаешь?,asr_like,4
+"T4-0131,FOOD,mixed_language,medium,ну осьминог рыбок ест please?!!,""latin_mix, punct_noise"",3"
+"T4-0132,IDENTIFICATION,short_child,simple,дельфин это...?,""punct_noise, short_form"",2"
+"T4-0133,CHARACTER,typo_noise,hard,""ой, он добрый?? морской конёк"",punct_noise,4"
+"T4-0134,IDENTIFICATION,typo_noise,medium,""ой, как его завут?? вообще"",punct_noise,2"
+"T4-0135,FOOD,typo_noise,medium,""эм, черепаха чем питается эээ!!"",punct_noise,1"
+"T4-0136,CHARACTER,short_child,simple,добрый...??,""punct_noise, short_form"",1"
+T4-0137,IDENTIFICATION,short_child,medium,как зовут прям!,short_form,2
+"T4-0138,REACTION,short_child,medium,круто щас...??,""punct_noise, short_form"",1"
+"T4-0139,REACTION,short_child,hard,ого кит наверно!!,""punct_noise, short_form"",1"
+"T4-0140,CHARACTER,mixed_language,simple,""скажите, а акула smart как я?"",latin_mix,2"
+T4-0141,CHARACTER,asr_noise,hard,он добрый краб?,short_form,3
+T4-0142,FOOD,mixed_language,medium,он ест рыбок please?,latin_mix,3
+"T4-0143,FOOD,short_child,medium,што ест щас...?,""punct_noise, short_form"",1"
+"T4-0144,IDENTIFICATION,short_child,simple,эта сом?!!,""asr_like, punct_noise, short_form"",2"
+"T4-0145,REACTION,short_child,medium,круто щас...?!!,""punct_noise, short_form"",1"
+"T4-0146,SIZE,mixed_language,medium,""эм, а тюлень вообще большой или нет please??"",""latin_mix, punct_noise"",1"
+T4-0147,IDENTIFICATION,asr_noise,medium,ну акула или кто ну!!,punct_noise,2
+"T4-0148,IDENTIFICATION,mixed_language,medium,ну это что за морской конёк please?!!,""latin_mix, punct_noise"",3"
+T4-0149,FOOD,short_child,medium,кит что кушает щас...?!!,punct_noise,2
+T4-0150,CHARACTER,short_child,hard,спокойный лобстер да,short_form,1
+"T4-0151,REACTION,punctuation_noise,hard,КЛАСС!!1! КАКОЙ КРАСИВЫЙ??!! лобстер да,""punct_noise, typo_like"",1"
+"T4-0152,FOOD,asr_noise,simple,""слуша й, он вообще хищный!!"",punct_noise,1"
+"T4-0153,FOOD,mixed_language,medium,""скажите, аон вообще что ест please?"",""asr_like, latin_mix, typo_like"",1"
+"T4-0154,FOOD,typo_noise,medium,""мне кажется, этот дельфин хищный? ага!!"",punct_noise,2"
+"T4-0155,IDENTIFICATION,typo_noise,hard,""скажите, эта что за скат медуза"",asr_like,2"
+"T4-0156,IDENTIFICATION,asr_noise,simple,""слуша й, это дельфин или kto"",latin_mix,2"
+"T4-0157,REACTION,mixed_language,simple,""very beautiful, этат сом so cute!"",latin_mix,1"
+T4-0158,CHARACTER,short_child,hard,сом злой сом вообще!!,punct_noise,1
+"T4-0159,IDENTIFICATION,mixed_language,simple,""скажите, это кто?!!"",""punct_noise, short_form"",2"
+"T4-0160,SIZE,asr_noise,medium,""скажите, осьминог вообще огромный или нет эээ!!"",punct_noise,2"
+T4-0161,IDENTIFICATION,short_child,hard,дельфин эта дельфин щас,asr_like,2
+"T4-0162,SIZE,typo_noise,medium,""ой, он прям здоровенный?? вообще"",punct_noise,1"
+T4-0163,FOOD,asr_noise,medium,а он кушае рыбок ага,typo_like,2
+"T4-0164,SIZE,asr_noise,medium,""мне кажется, этот дельфин маленький ага!!"",punct_noise,3"
+"T4-0165,FOOD,mixed_language,hard,""скажите, а скат кого кушает pls now"",latin_mix,2"
+"T4-0166,IDENTIFICATION,typo_noise,simple,""эм, как зовут этого морской каонёк"",typo_like,3"
+"T4-0167,SIZE,mixed_language,simple,этот скат большой??,""punct_noise, short_form"",3"
+T4-0168,CHARACTER,typo_noise,medium,а он играет как-то? мне!!,punct_noise,2
+T4-0169,FOOD,mixed_language,medium,акула рыбок eat please?,latin_mix,2
+"T4-0170,SIZE,asr_noise,simple,""эм, прям большой!!"",""punct_noise, short_form"",1"
+"T4-0171,IDENTIFICATION,typo_noise,simple,""скажите, эта што за акула"",asr_like,2"
+"T4-0172,IDENTIFICATION,short_child,simple,как называется??,""punct_noise, short_form"",1"
+"T4-0173,IDENTIFICATION,typo_noise,simple,а kto эта вообще?,""asr_like, latin_mix"",1"
+"T4-0174,FOOD,asr_noise,medium,""мне кажется, он вообще чо ест вообще!!"",punct_noise,2"
+"T4-0175,SIZE,typo_noise,simple,он балшой!!,""punct_noise, short_form"",1"
+"T4-0176,REACTION,mixed_language,medium,""super, этот кит очень nice! Это мило!"",""latin_mix, typo_like"",3"
+"T4-0177,IDENTIFICATION,mixed_language,hard,""мне кажется, кто это вообще pls tell me"",latin_mix,2"
+"T4-0178,CHARACTER,mixed_language,simple,""ой, etoт морская звезда игривый?"",latin_mix,1"
+"T4-0179,CHARACTER,mixed_language,simple,""мне кажется, морская звезда kind вообще?"",latin_mix,1"
+T4-0180,IDENTIFICATION,short_child,hard,это сом сом вообще!!,punct_noise,2
+T4-0181,CHARACTER,typo_noise,simple,он играет как-то,short_form,2
+"T4-0182,IDENTIFICATION,short_child,simple,кто эта?,""asr_like, short_form"",2"
+T4-0183,CHARACTER,mixed_language,simple,ну он спокойный?,short_form,1
+"T4-0184,REACTION,mixed_language,hard,""really nice, этат дельфин beautiful! дельфин щас"",latin_mix,1"
+T4-0185,FOOD,short_child,medium,рыбок ест прям!?,short_form,2
+"T4-0186,FOOD,typo_noise,hard,""ой, кит рыбок ест? сом!!"",punct_noise,4"
+"T4-0187,FOOD,mixed_language,medium,""скажите, он вообще что ест please?"",latin_mix,2"
+"T4-0188,IDENTIFICATION,short_child,simple,kto это?,""latin_mix, short_form"",1"
+T4-0189,SIZE,mixed_language,hard,а морской конёк вообще огромный или нет pls quick?,latin_mix,3
+"T4-0190,SIZE,mixed_language,hard,ну он huge pls fast!!,""latin_mix, punct_noise"",1"
+"T4-0191,CHARACTER,asr_noise,simple,""мне кажется, морская звезда добрый вообще!!"",punct_noise,2"
+"T4-0192,FOOD,typo_noise,hard,""мне кажется, а креветка кого кушае? осьминог"",typo_like,2"
+"T4-0193,IDENTIFICATION,mixed_language,simple,а eto what за кит?!!,""latin_mix, punct_noise"",1"
+"T4-0194,REACTION,punctuation_noise,medium,НИЧЕГО СЕБЕ???!! ВОТ ЭТО ДА!?!! Прям вау!,""punct_noise, typo_like"",2"
+"T4-0195,IDENTIFICATION,mixed_language,hard,""слушай, это краб или kto pls quick"",latin_mix,2"
+"T4-0196,FOOD,mixed_language,simple,""мне кажется, он вообще што eat?"",latin_mix,1"
+T4-0197,REACTION,short_child,hard,красиво лобстер да,short_form,2
+"T4-0198,REACTION,punctuation_noise,medium,КРУТО!!1! КАКОЙ КРАСИВЫЙ??!! Это мило!,""punct_noise, typo_like"",2"
+"T4-0199,CHARACTER,mixed_language,medium,""слушай, он умный please??"",""latin_mix, punct_noise"",1"
+T4-0200,FOOD,short_child,hard,кого кушает дельфин наверно!!,punct_noise,2
+"T4-0201,IDENTIFICATION,mixed_language,hard,""скажите, это что за скат pls now"",latin_mix,2"
+"T4-0202,CHARACTER,mixed_language,simple,""эм, etoт морской конёк игривый?"",latin_mix,2"
+"T4-0203,IDENTIFICATION,typo_noise,medium,""слушай, что эта за штука? мне"",asr_like,1"
+"T4-0204,REACTION,mixed_language,medium,""amazing, этот морской каонёк классный! Мне нравится!"",""latin_mix, typo_like"",2"
+"T4-0205,FOOD,typo_noise,hard,""мне кажется, медуза чем питается? черепаха!!"",punct_noise,1"
+"T4-0206,FOOD,mixed_language,simple,он вообще predator?!!,""latin_mix, punct_noise, short_form"",1"
+"T4-0207,SIZE,mixed_language,hard,""ой, аон огромный pls fast"",""asr_like, latin_mix, typo_like"",1"
+T4-0208,IDENTIFICATION,short_child,simple,кто это?,short_form,2
+"T4-0209,IDENTIFICATION,typo_noise,medium,""мне кажется, как зовут этого дельфин? ага!!"",punct_noise,3"
+"T4-0210,IDENTIFICATION,typo_noise,medium,""эм, кто это ваще эээ!!"",punct_noise,2"
+"T4-0211,CHARACTER,mixed_language,simple,""эм, а осьминог вредный??"",punct_noise,1"
+"T4-0212,CHARACTER,short_child,hard,играет креветка щас!!,""punct_noise, short_form"",1"
+"T4-0213,REACTION,punctuation_noise,hard,НИЧЕГО СЕБЕ!!!! СУПЕР!!!??! акула вообще,""punct_noise, typo_like"",1"
+"T4-0214,FOOD,typo_noise,medium,""скажите, аон кушает рыбок просто!!"",""asr_like, punct_noise, typo_like"",2"
+"T4-0215,SIZE,mixed_language,hard,а морской каонёк вообще огромный или нет pls quick,""latin_mix, typo_like"",2"
+"T4-0216,REACTION,short_child,simple,красиво!!,""punct_noise, short_form"",1"
+T4-0217,IDENTIFICATION,short_child,hard,тюлень эта тюлень прям,asr_like,1
+T4-0218,CHARACTER,asr_noise,simple,ну скат добрый,short_form,2
+T4-0219,FOOD,short_child,medium,рыбок ест как думаешь??,punct_noise,3
+"T4-0220,IDENTIFICATION,typo_noise,hard,""слушай, это кто?? тюлень"",punct_noise,2"
+"T4-0221,CHARACTER,mixed_language,medium,""ой, а краб умный как я please?!!"",""latin_mix, punct_noise"",2"
+"T4-0222,FOOD,mixed_language,medium,""слушай, лобстер рыбок ест please?!!"",""latin_mix, punct_noise"",3"
+T4-0223,FOOD,typo_noise,medium,а тюлень водоросли ест ну!!,punct_noise,1
+"T4-0224,SIZE,mixed_language,medium,акула крупный please?,""latin_mix, short_form"",1"
+"T4-0225,IDENTIFICATION,mixed_language,medium,""эм, эта тюлень или кто please??"",""asr_like, latin_mix, punct_noise"",2"
+"T4-0226,REACTION,mixed_language,hard,""amazing, этот морской конёк прям wow! морской конёк или нет"",latin_mix,3"
+"T4-0227,REACTION,mixed_language,hard,""really nice, этот тюлень очень nice! тюлень прям"",latin_mix,1"
+"T4-0228,FOOD,typo_noise,hard,""ой, кит рыбок ест?? сом"",punct_noise,4"
+"T4-0229,IDENTIFICATION,mixed_language,medium,""ой, что это за штука please?"",latin_mix,1"
+T4-0230,FOOD,asr_noise,medium,тюлень вод оросли ест ну!!,punct_noise,1
+"T4-0231,CHARACTER,mixed_language,hard,""ой, аон добрый pls fast!!"",""asr_like, latin_mix, punct_noise, typo_like"",1"
+"T4-0232,IDENTIFICATION,short_child,medium,это медуза скажи...?,""punct_noise, short_form"",1"
+"T4-0233,IDENTIFICATION,short_child,medium,kto эта как думаешь?,""asr_like, latin_mix"",2"
+T4-0234,CHARACTER,mixed_language,hard,а а морская звезда вредный pls now?,latin_mix,1
+"T4-0235,REACTION,mixed_language,simple,""so pretty, этот акула прям wow!!"",""latin_mix, punct_noise"",2"
+"T4-0236,SIZE,typo_noise,medium,""ой, этот морская звезда маленький?? мне!!"",punct_noise,3"
+"T4-0237,FOOD,short_child,medium,кого кушает скажи...??,""punct_noise, short_form"",1"
+"T4-0238,FOOD,short_child,hard,кого кушае креветка щас!!,""punct_noise, typo_like"",1"
+T4-0239,CHARACTER,short_child,simple,он кусается!?,short_form,1
+"T4-0240,REACTION,mixed_language,simple,""super, этот скат so cute!"",latin_mix,2"
+"T4-0241,CHARACTER,mixed_language,hard,ну осьминог добрый вообще pls tell me!!,""latin_mix, punct_noise"",2"
+T4-0242,REACTION,short_child,hard,ого скат прям,short_form,1
+"T4-0243,IDENTIFICATION,short_child,medium,как называется скажи...?,""punct_noise, short_form"",1"
+"T4-0244,IDENTIFICATION,asr_noise,hard,""слушай, это kto тюлень"",latin_mix,1"
+"T4-0245,CHARACTER,typo_noise,hard,""мне кажется, медуза можит укусить? черепаха!!"",punct_noise,1"
+T4-0246,IDENTIFICATION,mixed_language,simple,а eto what за кит?,latin_mix,1
+"T4-0247,IDENTIFICATION,asr_noise,medium,""скажите, осьминог или kto эээ!!"",""latin_mix, punct_noise"",1"
+"T4-0248,REACTION,mixed_language,medium,""so cool, этат краб прям wow! Это мило!"",""latin_mix, typo_like"",2"
+"T4-0249,REACTION,short_child,simple,вау...?!!,""punct_noise, short_form"",1"
+"T4-0250,REACTION,punctuation_noise,medium,КРУТО!!!1! КАКОЙ КРАСИВЫЙ??!! Это мило!,""punct_noise, typo_like"",2"
+T4-0251,SIZE,mixed_language,medium,а он большой please?,latin_mix,2
+T4-0252,IDENTIFICATION,typo_noise,medium,как его зовут ну,short_form,3
+"T4-0253,REACTION,punctuation_noise,hard,НИЧЕГО СЕБЕ!?!! МНЕ НРАВИТСЯ!!1! креветка щас,""punct_noise, typo_like"",1"
+"T4-0254,SIZE,mixed_language,medium,ну аон прям большой please?,""asr_like, latin_mix, typo_like"",1"
+"T4-0255,REACTION,short_child,simple,красиво??,""punct_noise, short_form"",1"
+"T4-0256,SIZE,mixed_language,medium,""скажите, etoт черепаха big please?!!"",""latin_mix, punct_noise"",1"
+"T4-0257,SIZE,asr_noise,hard,""мне кажется, он п рям большой осьминог!!"",punct_noise,3"
+"T4-0258,REACTION,punctuation_noise,hard,ВАУ!!1! КАКОЙ КРАСИВЫЙ???!! морская звезда скажи,""punct_noise, typo_like"",2"
+"T4-0259,SIZE,short_child,medium,медуза большой скажи...?,""punct_noise, short_form"",1"
+"T4-0260,CHARACTER,asr_noise,medium,""мне кажется, он спокойный вообще!!?"",punct_noise,1"
+"T4-0261,REACTION,mixed_language,simple,""wow, этот осьминог классный!"",latin_mix,2"
+"T4-0262,FOOD,short_child,simple,осьминог ест рыбок!!?,""punct_noise, short_form"",3"
+"T4-0263,CHARACTER,typo_noise,medium,""слушай, лобстер добрый вообще? мне!!"",punct_noise,2"
+"T4-0264,SIZE,short_child,simple,лобстер большой??!!,""punct_noise, short_form"",2"
+"T4-0265,REACTION,punctuation_noise,hard,НИЧЕГО СЕБЕ!??!! МНЕ НРАВИТСЯ!!1! креветка щас,""punct_noise, typo_like"",1"
+T4-0266,CHARACTER,asr_noise,medium,акула добрый вообще просто!!,punct_noise,2
+"T4-0267,SIZE,short_child,medium,дельфин большой щас...??,""punct_noise, short_form"",2"
+"T4-0268,FOOD,asr_noise,medium,""мне кажется, этот дельфин хищный ага!!"",punct_noise,2"
+"T4-0269,IDENTIFICATION,mixed_language,medium,""мне кажется, eto what за креветка please?"",latin_mix,1"
+T4-0270,FOOD,short_child,medium,сом ест рыбок или нет!!,punct_noise,3
+"T4-0271,CHARACTER,mixed_language,medium,""эм, он умный please?"",latin_mix,1"
+"T4-0272,SIZE,short_child,medium,большой вообще?!!,""punct_noise, short_form"",1"
+"T4-0273,REACTION,mixed_language,medium,""very beautiful, этот медуза прям wow! Прям вау!"",""latin_mix, typo_like"",2"
+"T4-0274,REACTION,mixed_language,medium,""very beautiful, этот сом beautiful!! Мне нравится!"",""latin_mix, punct_noise, typo_like"",2"
+"T4-0275,IDENTIFICATION,typo_noise,medium,""скажите, эта осьминог или кто эээ!!"",""asr_like, punct_noise"",3"
+"T4-0276,REACTION,punctuation_noise,simple,КРУТО!?!! МНЕ НРАВИТСЯ!!1!,""punct_noise, short_form, typo_like"",1"
+"T4-0277,SIZE,asr_noise,simple,""ой, он огромный"",short_form,2"
+"T4-0278,CHARACTER,typo_noise,simple,""скажите, он умный!!"",""punct_noise, short_form"",1"
+T4-0279,FOOD,short_child,simple,скат ест рыбок!?,short_form,3
+"T4-0280,CHARACTER,short_child,medium,добрый наверно??,""punct_noise, short_form"",1"
+"T4-0281,IDENTIFICATION,mixed_language,simple,""слушай, как его name?"",latin_mix,2"
+"T4-0282,REACTION,punctuation_noise,medium,ВАУ!!!!?! ОСЬМИНОГ!!! Красиво!,""punct_noise, short_form, typo_like"",3"
+"T4-0283,SIZE,asr_noise,medium,""ой, этот морская звезда маленький мне!!"",punct_noise,3"
+T4-0284,CHARACTER,short_child,medium,добрый как думаешь?,short_form,2
+"T4-0285,IDENTIFICATION,asr_noise,simple,""ой, кто эта!!"",""asr_like, punct_noise, short_form"",2"
+"T4-0286,SIZE,mixed_language,medium,он огромный please?,""latin_mix, short_form"",2"
+"T4-0287,FOOD,typo_noise,simple,""ой, аон вообще што ест?"",""asr_like, typo_like"",1"
+T4-0288,IDENTIFICATION,asr_noise,hard,кто это краб,short_form,3
+"T4-0289,SIZE,mixed_language,medium,""ой, кит крупный please??"",""latin_mix, punct_noise"",1"
+"T4-0290,REACTION,punctuation_noise,medium,ВАУ!?!! МНЕ НРАВИТСЯ!!1! Супер!,""punct_noise, typo_like"",1"
+"T4-0291,REACTION,mixed_language,simple,""so pretty, этат акула прям wow!"",latin_mix,1"
+"T4-0292,IDENTIFICATION,typo_noise,simple,""скажите, эта что за акула"",asr_like,2"
+T4-0293,IDENTIFICATION,typo_noise,medium,што эта за штука просто,asr_like,1
+"T4-0294,IDENTIFICATION,mixed_language,medium,а это кто please?!!,""latin_mix, punct_noise"",2"
+T4-0295,IDENTIFICATION,short_child,medium,это сом или нет!!,punct_noise,2
+"T4-0296,IDENTIFICATION,typo_noise,simple,""скажите, кто эта вообще?"",asr_like,2"
+"T4-0297,REACTION,punctuation_noise,simple,КРУТО!??!! МНЕ НРАВИТСЯ!!1!,""punct_noise, short_form, typo_like"",1"
+"T4-0298,IDENTIFICATION,short_child,simple,как называется!!,""punct_noise, short_form"",1"
+"T4-0299,SIZE,mixed_language,simple,а он прям big?!!,""latin_mix, punct_noise, short_form"",1"
+"T4-0300,IDENTIFICATION,mixed_language,medium,""ой, что эта за штука please?"",""asr_like, latin_mix"",1"
+T4-0301,SIZE,mixed_language,simple,ну а акула вообще огромный или нет??,punct_noise,2
+"T4-0302,CHARACTER,mixed_language,medium,акула добрый вообще please??,""latin_mix, punct_noise"",2"
+"T4-0303,SIZE,mixed_language,hard,""эм, этат акула большой pls honestly"",latin_mix,2"
+"T4-0304,FOOD,asr_noise,simple,""скажите, сом ч ем питается!!"",punct_noise,1"
+"T4-0305,IDENTIFICATION,asr_noise,medium,""мне кажется, кто это мне!!"",punct_noise,2"
+"T4-0306,REACTION,mixed_language,simple,""very beautiful, этот сом so cute!?"",latin_mix,2"
+"T4-0307,IDENTIFICATION,mixed_language,simple,""скажите, это кто?"",short_form,2"
+T4-0308,FOOD,typo_noise,simple,этат скат что кушает!!,punct_noise,2
+"T4-0309,IDENTIFICATION,typo_noise,simple,""эм, эта что за осьминог?"",asr_like,2"
+"T4-0310,FOOD,mixed_language,simple,""эм, etoт морской конёк what кушает?"",latin_mix,3"
+T4-0311,IDENTIFICATION,short_child,medium,как зовут прям!?,short_form,2
+"T4-0312,REACTION,mixed_language,medium,""super, этат скат beautiful! Красиво!?"",""latin_mix, typo_like"",2"
+"T4-0313,SIZE,short_child,simple,маленький...?!!,""punct_noise, short_form"",1"
+"T4-0314,IDENTIFICATION,short_child,medium,тюлень это вообще??!!,""punct_noise, short_form"",1"
+T4-0315,SIZE,mixed_language,medium,а он балшой please?,latin_mix,1
+T4-0316,SIZE,short_child,medium,огромный вообще?,short_form,1
+"T4-0317,IDENTIFICATION,short_child,medium,это кто щас...??,""punct_noise, short_form"",2"
+"T4-0318,IDENTIFICATION,short_child,simple,как зовут??,""punct_noise, short_form"",2"
+"T4-0319,CHARACTER,mixed_language,hard,""скажите, а скат умный как я pls now!!?"",""latin_mix, punct_noise"",2"
+"T4-0320,SIZE,mixed_language,simple,""скажите, он большой?"",short_form,2"
+"T4-0321,SIZE,short_child,simple,акула крупный?!!,""punct_noise, short_form"",1"
+"T4-0322,SIZE,mixed_language,medium,""скажите, а осьминог вообще огромный или нет please??"",""latin_mix, punct_noise"",2"
+T4-0323,SIZE,asr_noise,medium,ну акула вообще огро мный или нет ну!!?,punct_noise,1
+"T4-0324,REACTION,mixed_language,medium,""wow, этат осьминог прям wow! Мне нравится!"",""latin_mix, typo_like"",1"
+"T4-0325,IDENTIFICATION,asr_noise,medium,""слушай, как его зовут ага!!?"",punct_noise,3"
+"T4-0326,FOOD,mixed_language,medium,""эм, он кушает рыбок please??!!"",""latin_mix, punct_noise"",3"
+"T4-0327,FOOD,short_child,simple,что ест??!!,""punct_noise, short_form"",1"
+"T4-0328,CHARACTER,asr_noise,medium,а он умный ага!!,""punct_noise, short_form"",1"
+"T4-0329,REACTION,short_child,medium,красиво как думаешь??,""punct_noise, short_form"",2"
+"T4-0330,REACTION,mixed_language,simple,""amazing, этат лобстер очень nice!"",latin_mix,1"
+"T4-0331,CHARACTER,short_child,simple,он кусается...??,""punct_noise, short_form"",1"
+"T4-0332,REACTION,punctuation_noise,hard,ОФИГЕТЬ!!!?! СОМ!!! сом вообще,""punct_noise, typo_like"",1"
+"T4-0333,REACTION,short_child,simple,красиво!!?,""punct_noise, short_form"",1"
+"T4-0334,IDENTIFICATION,asr_noise,simple,""скажите, кто в ообще!!"",punct_noise,1"
+"T4-0335,IDENTIFICATION,asr_noise,hard,""ой, что эта за штука сом"",asr_like,2"
+"T4-0336,IDENTIFICATION,typo_noise,hard,""скажите, эта што за скат медуза"",asr_like,2"
+"T4-0337,IDENTIFICATION,typo_noise,simple,""эм, как зовут этого морской конёк!!"",punct_noise,4"
+"T4-0338,REACTION,mixed_language,hard,""super, этат скат классный! скат прям?"",latin_mix,1"
+"T4-0339,REACTION,short_child,medium,красиво скажи...?!!,""punct_noise, short_form"",1"
+"T4-0340,REACTION,short_child,medium,вау наверно??!!,""punct_noise, short_form"",1"
+"T4-0341,FOOD,mixed_language,hard,аон вообще what ест pls quick?,""asr_like, latin_mix, typo_like"",1"
+"T4-0342,FOOD,mixed_language,medium,""слушай, лобстер рыбок ест please?"",latin_mix,3"
+"T4-0343,SIZE,typo_noise,simple,""мне кажется, он огромный?!!"",punct_noise,2"
+T4-0344,SIZE,mixed_language,simple,он прям здоровенный?,short_form,1
+"T4-0345,FOOD,typo_noise,medium,""мне кажется, он вообще что ест?? вообще"",punct_noise,2"
+"T4-0346,IDENTIFICATION,mixed_language,medium,ну эта что за морской конёк please?!!,""asr_like, latin_mix, punct_noise"",3"
+"T4-0347,SIZE,mixed_language,medium,""мне кажется, он прям big please?"",latin_mix,1"
+"T4-0348,IDENTIFICATION,short_child,medium,тюлень это вообще?!!,""punct_noise, short_form"",1"
+"T4-0349,SIZE,mixed_language,medium,""мне кажется, этот дельфин маленький please?!!"",""latin_mix, punct_noise"",3"
+"T4-0350,SIZE,asr_noise,hard,""слушай, он балшой тюлень!!"",punct_noise,1"
+"T4-0351,FOOD,short_child,simple,рыбок ест?!!,""punct_noise, short_form"",2"
+T4-0352,SIZE,short_child,hard,маленький лобстер да,short_form,2
+"T4-0353,REACTION,mixed_language,medium,""really nice, этот тюлень прям wow! Очень!?"",""latin_mix, typo_like"",1"
+"T4-0354,REACTION,mixed_language,hard,""wow, этот морская звезда классный! морская звезда скажи"",latin_mix,2"
+"T4-0355,FOOD,typo_noise,medium,""скажите, аон кушает рыбок просто"",""asr_like, typo_like"",2"
+"T4-0356,FOOD,mixed_language,simple,""ой, etoт морская звезда what кушает?"",latin_mix,2"
+"T4-0357,CHARACTER,asr_noise,medium,""слуш ай, лобстер добрый вообще мне!!"",punct_noise,2"
+"T4-0358,CHARACTER,short_child,simple,он кусается...?,""punct_noise, short_form"",1"
+"T4-0359,SIZE,typo_noise,medium,""слушай, лобстер крупный? мне!!"",punct_noise,1"
+"T4-0360,FOOD,asr_noise,simple,""ой, он ест рыбок"",short_form,3"
+"T4-0361,REACTION,mixed_language,hard,""so pretty, этот креветка прям wow! креветка щас"",latin_mix,2"
+"T4-0362,FOOD,typo_noise,simple,""эм, а осьминог водоросли ест!!"",punct_noise,2"
+"T4-0363,SIZE,mixed_language,simple,""эм, черепаха больше меня??"",punct_noise,1"
+"T4-0364,FOOD,asr_noise,hard,""мне кажется, медуза чем питается черепаха!!"",punct_noise,1"
+"T4-0365,IDENTIFICATION,asr_noise,simple,""мне кажется, что это за штука!!"",punct_noise,1"
+"T4-0366,REACTION,punctuation_noise,medium,КРУТО!!!??! СКАТ!!! Красиво!,""punct_noise, short_form, typo_like"",3"
+"T4-0367,CHARACTER,asr_noise,hard,""слушай, аон играет как-то акула!!"",""asr_like, punct_noise, typo_like"",2"
+T4-0368,IDENTIFICATION,asr_noise,simple,черепаха или кто?,short_form,2
+"T4-0369,REACTION,short_child,medium,круто наверно???!!,""punct_noise, short_form"",1"
+"T4-0370,REACTION,punctuation_noise,medium,ВАУ!!??!! МНЕ НРАВИТСЯ!!1! Супер!,""punct_noise, typo_like"",1"
+T4-0371,CHARACTER,typo_noise,hard,а этот лобстер игривый?? скат,punct_noise,3
+"T4-0372,REACTION,mixed_language,hard,""super, этот кит so cute! кит наверно"",latin_mix,2"
+T4-0373,FOOD,asr_noise,medium,а он кушает рыбок ага!!,punct_noise,3
+T4-0374,FOOD,short_child,hard,морская звезда што кушает морская звезда скажи!!,punct_noise,2
+"T4-0375,FOOD,mixed_language,simple,""эм, а осьминог водоросли eat??"",""latin_mix, punct_noise"",1"
+"T4-0376,CHARACTER,mixed_language,hard,""слушай, etoт кит игривый pls honestly"",latin_mix,1"
+"T4-0377,REACTION,punctuation_noise,hard,УХ ТЫ???!! ВОТ ЭТО ДА!?!! дельфин щас,""punct_noise, typo_like"",2"
+"T4-0378,SIZE,asr_noise,medium,а аон большой ага,""asr_like, typo_like"",1"
+T4-0379,IDENTIFICATION,mixed_language,medium,что это за штука please?,latin_mix,1
+"T4-0380,FOOD,short_child,simple,што ест??,""punct_noise, short_form"",1"
+"T4-0381,SIZE,asr_noise,hard,""мне кажется, он п рям балшой осьминог!!"",punct_noise,2"
+T4-0382,IDENTIFICATION,asr_noise,medium,ну акула или кто ну?!!,punct_noise,2
+T4-0383,CHARACTER,asr_noise,simple,этат скат игривый,short_form,1
+"T4-0384,SIZE,mixed_language,medium,""ой, кит крупный please?"",latin_mix,1"
+T4-0385,FOOD,mixed_language,simple,а тюлень водоросли ест??,punct_noise,1
+"T4-0386,SIZE,mixed_language,simple,""ой, etoт морская звезда маленький?"",latin_mix,2"
+"T4-0387,IDENTIFICATION,short_child,medium,кто эта наверно??!!,""asr_like, punct_noise, short_form"",2"
+"T4-0388,IDENTIFICATION,mixed_language,simple,""эм, как зовут etoго морской конёк?"",latin_mix,4"
+"T4-0389,FOOD,asr_noise,simple,""ой, аон вообще чо ест"",""asr_like, typo_like"",1"
+T4-0390,FOOD,asr_noise,medium,а дельфин чем питается вообще!!,punct_noise,1
+"T4-0391,SIZE,mixed_language,simple,""слушай, он прям здоровенный?!!"",punct_noise,1"
+"T4-0392,SIZE,mixed_language,simple,""слушай, а дельфин вообще big или нет??"",""latin_mix, punct_noise"",1"
+"T4-0393,FOOD,short_child,medium,что ест да??,""punct_noise, short_form"",1"
+T4-0394,FOOD,mixed_language,simple,ну этот сом predator?,latin_mix,2
+"T4-0395,FOOD,mixed_language,medium,""ой, кит рыбок ест please??"",""latin_mix, punct_noise"",3"
+"T4-0396,SIZE,typo_noise,simple,""эм, он прям большой!!"",punct_noise,2"
+"T4-0397,SIZE,mixed_language,medium,""мне кажется, этот дельфин маленький please?"",latin_mix,3"
+"T4-0398,FOOD,short_child,simple,што ест...?,""punct_noise, short_form"",1"
+"T4-0399,FOOD,mixed_language,medium,""мне кажется, а креветка кого кушает please??"",""latin_mix, punct_noise"",2"
+T4-0400,FOOD,short_child,simple,черепаха ест рыбок?,short_form,3
+"T4-0401,FOOD,mixed_language,medium,""слушай, он кушает рыбок please?"",latin_mix,3"
+"T4-0402,REACTION,short_child,simple,вау?!!,""punct_noise, short_form"",1"
+T4-0403,FOOD,asr_noise,medium,ну вообщ е чо ест ну!!,punct_noise,1
+"T4-0404,REACTION,mixed_language,hard,""super, этот скат классный! скат прям"",latin_mix,2"
+"T4-0405,IDENTIFICATION,mixed_language,medium,как его зовут please?!!,""latin_mix, punct_noise"",3"
+"T4-0406,REACTION,punctuation_noise,simple,ОГО???!! ВОТ ЭТО ДА!?!!,""punct_noise, typo_like"",1"
+"T4-0407,REACTION,punctuation_noise,hard,ВАУ!!!1! КАКОЙ КРАСИВЫЙ??!! морская звезда скажи,""punct_noise, typo_like"",2"
+"T4-0408,IDENTIFICATION,mixed_language,medium,""ой, что это за штука please?!!"",""latin_mix, punct_noise"",1"
+"T4-0409,FOOD,short_child,medium,кого кушает наверно??!!,""punct_noise, short_form"",1"
+T4-0410,CHARACTER,mixed_language,hard,а а морская звезда вредный pls now,latin_mix,1
+"T4-0411,SIZE,mixed_language,hard,""эм, этот акула большой pls honestly"",latin_mix,3"
+"T4-0412,CHARACTER,asr_noise,simple,""ой, он добрый?"",short_form,2"
+"T4-0413,CHARACTER,typo_noise,hard,он спокойный кит?!!,""punct_noise, short_form"",2"
+T4-0414,FOOD,mixed_language,medium,а этат лобстер что кушает please?,latin_mix,2
+"T4-0415,REACTION,punctuation_noise,medium,ОГО!!1! КАКОЙ КРАСИВЫЙ??!! Это мило!,""punct_noise, typo_like"",1"
+"T4-0416,CHARACTER,typo_noise,simple,""эм, а осьминог вредный!!"",punct_noise,1"
+T4-0417,IDENTIFICATION,typo_noise,medium,а эта медуза или кто? мне,asr_like,2
+"T4-0418,REACTION,mixed_language,medium,""very beautiful, этат сом beautiful! Мне нравится!"",""latin_mix, typo_like"",1"
+T4-0419,REACTION,short_child,simple,вау?,short_form,1
+"T4-0420,REACTION,punctuation_noise,medium,ВАУ!!?!! МНЕ НРАВИТСЯ!!1! Супер!,""punct_noise, typo_like"",1"
+"T4-0421,CHARACTER,mixed_language,hard,ну он добрый pls fast!!,""latin_mix, punct_noise"",2"
+T4-0422,SIZE,short_child,simple,огромный?,short_form,1
+T4-0423,SIZE,short_child,hard,маленький морская звезда скажи!!,punct_noise,2
+"T4-0424,FOOD,asr_noise,hard,""слушай, он вообще хищный акула!!"",punct_noise,2"
+"T4-0425,SIZE,mixed_language,medium,""скажите, а осьминог вообще огромный или нет please?"",latin_mix,2"
+"T4-0426,REACTION,punctuation_noise,hard,КРУТО??!!! ВОТ ЭТО ДА!?!! кит наверно,""punct_noise, typo_like"",3"
+"T4-0427,IDENTIFICATION,asr_noise,medium,""скажите, это кто просто!!"",punct_noise,2"
+"T4-0428,FOOD,short_child,medium,что ест скажи...??,""punct_noise, short_form"",1"
+"T4-0429,SIZE,short_child,simple,маленький???,""punct_noise, short_form"",1"
+"T4-0430,SIZE,mixed_language,medium,""ой, он прям здоровенный please?"",latin_mix,1"
+"T4-0431,FOOD,typo_noise,simple,аон кушает рыбок,""asr_like, short_form, typo_like"",2"
+"T4-0432,FOOD,mixed_language,medium,""мне кажется, этат дельфин хищный please?"",latin_mix,1"
+"T4-0433,REACTION,mixed_language,medium,""so pretty, этат креветка классный! Прям вау!"",""latin_mix, typo_like"",2"
+T4-0434,CHARACTER,short_child,simple,добрый?,short_form,1
+"T4-0435,CHARACTER,mixed_language,simple,этот скат игривый??,""punct_noise, short_form"",2"
+"T4-0436,FOOD,typo_noise,hard,""скажите, этат черепаха хищный креветка?!!"",punct_noise,2"
+T4-0437,FOOD,typo_noise,simple,он вообще хищный,short_form,1
+"T4-0438,IDENTIFICATION,short_child,medium,дельфин это да??,""punct_noise, short_form"",2"
+"T4-0439,IDENTIFICATION,asr_noise,medium,""слушай, ч то эта за штука мне"",asr_like,1"
+"T4-0440,IDENTIFICATION,mixed_language,simple,""ой, как зовут etoго морская звезда?"",latin_mix,3"
+"T4-0441,FOOD,typo_noise,simple,""ой, он вообще што ест??"",punct_noise,2"
+T4-0442,IDENTIFICATION,asr_noise,medium,а кто эта вообще вообще,asr_like,2
+"T4-0443,IDENTIFICATION,short_child,simple,кто вообще...??!!,""punct_noise, short_form"",1"
+"T4-0444,FOOD,asr_noise,simple,""ой, он ест рыбок!!"",punct_noise,3"
+"T4-0445,FOOD,mixed_language,medium,""скажите, etoт черепаха хищный please?!!"",""latin_mix, punct_noise"",1"
+"T4-0446,FOOD,mixed_language,medium,""эм, он вообще predator please?"",latin_mix,1"
+"T4-0447,IDENTIFICATION,asr_noise,simple,""ой, это лобстер или kto"",latin_mix,2"
+"T4-0448,FOOD,asr_noise,hard,""ой, аон ест рыбок морской конёк"",""asr_like, typo_like"",4"
+"T4-0449,SIZE,typo_noise,simple,""ой, он агромный?"",short_form,1"
+"T4-0450,REACTION,punctuation_noise,medium,ВАУ!??!! МНЕ НРАВИТСЯ!!1! Супер!,""punct_noise, typo_like"",1"
+T4-0451,REACTION,short_child,hard,ого кит наверно,short_form,1
+"T4-0452,REACTION,mixed_language,medium,""really nice, этат дельфин so cute! Это мило!?"",""latin_mix, typo_like"",2"
+"T4-0453,REACTION,punctuation_noise,hard,ОФИГЕТЬ!!!!?! СОМ!!! сом вообще,""punct_noise, typo_like"",1"
+"T4-0454,IDENTIFICATION,mixed_language,simple,""эм, это что за осьминог??"",punct_noise,2"
+T4-0455,IDENTIFICATION,typo_noise,simple,эта черепаха или кто,asr_like,3
+T4-0456,IDENTIFICATION,asr_noise,simple,а как называется краб!!,punct_noise,2
+T4-0457,SIZE,asr_noise,medium,ну акула вообще огро мный или нет ну!!,punct_noise,1
+"T4-0458,FOOD,mixed_language,medium,""ой, кит рыбок ест please??!!"",""latin_mix, punct_noise"",3"
+T4-0459,FOOD,short_child,medium,акула ест рыбок вообще?!!,punct_noise,3
+"T4-0460,SIZE,short_child,simple,маленький...??,""punct_noise, short_form"",1"
+"T4-0461,REACTION,punctuation_noise,medium,НИЧЕГО СЕБЕ??!! ВОТ ЭТО ДА!?!! Прям вау!,""punct_noise, typo_like"",2"
+"T4-0462,SIZE,short_child,simple,краб большой??,""punct_noise, short_form"",2"
+"T4-0463,IDENTIFICATION,typo_noise,simple,""скажите, эта что за акула!!"",""asr_like, punct_noise"",2"
+"T4-0464,SIZE,mixed_language,medium,""слушай, лобстер крупный please?"",latin_mix,1"
+"T4-0465,REACTION,mixed_language,simple,""wow, этот морская звезда so cute!?"",latin_mix,2"
+T4-0466,REACTION,short_child,hard,прикольно сом вообще,short_form,1
+"T4-0467,SIZE,typo_noise,medium,""скажите, а осьминог вообще огромный или нет эээ!!"",punct_noise,2"
+"T4-0468,SIZE,typo_noise,medium,""ой, этот морская звезда маленький?? мне"",punct_noise,3"
+T4-0469,SIZE,short_child,simple,огромный!?,short_form,1
+T4-0470,SIZE,mixed_language,medium,ну он прям большой please?,latin_mix,2
+"T4-0471,REACTION,mixed_language,hard,""super, этат кит so cute! кит наверно"",latin_mix,1"
+"T4-0472,SIZE,mixed_language,hard,""слушай, etoт кит big pls honestly?"",latin_mix,1"
+"T4-0473,IDENTIFICATION,typo_noise,hard,""слушай, эта кто? тюлень!!"",""asr_like, punct_noise"",2"
+"T4-0474,CHARACTER,asr_noise,simple,""ой, он спокойный"",short_form,1"
+T4-0475,IDENTIFICATION,short_child,simple,как зовут!?,short_form,2
+T4-0476,CHARACTER,typo_noise,hard,а этат лобстер игривый?? скат,punct_noise,2
+T4-0477,REACTION,short_child,medium,вау как думаешь?,short_form,2
+"T4-0478,FOOD,mixed_language,simple,ну аон вообще what ест?!!,""asr_like, latin_mix, punct_noise, typo_like"",1"
+T4-0479,IDENTIFICATION,typo_noise,hard,а как завут этого лобстер?? скат,punct_noise,3
+"T4-0480,IDENTIFICATION,typo_noise,medium,""эм, кто эта ваще эээ"",asr_like,2"
+"T4-0481,REACTION,punctuation_noise,medium,ВАУ!!!?! ОСЬМИНОГ!!! Красиво!,""punct_noise, short_form, typo_like"",3"
+T4-0482,SIZE,typo_noise,simple,ну скат крупный?,short_form,1
+"T4-0483,FOOD,mixed_language,medium,""мне кажется, а креветка кого кушает please?"",latin_mix,2"
+T4-0484,SIZE,typo_noise,simple,он балшой?,short_form,1
+"T4-0485,IDENTIFICATION,mixed_language,medium,что эта за штука please?,""asr_like, latin_mix"",1"
+"T4-0486,IDENTIFICATION,typo_noise,hard,кто эта краб,""asr_like, short_form"",3"
+"T4-0487,IDENTIFICATION,typo_noise,hard,""эм, эта тюлень или кто лобстер"",asr_like,3"
+"T4-0488,IDENTIFICATION,short_child,medium,это кто прям!!,""punct_noise, short_form"",2"
+"T4-0489,IDENTIFICATION,short_child,simple,это сом?!!,""punct_noise, short_form"",2"
+"T4-0490,FOOD,short_child,simple,кого кушает???,""punct_noise, short_form"",1"
+"T4-0491,IDENTIFICATION,typo_noise,simple,""эм, как зовут этаго морской конёк"",typo_like,4"
+"T4-0492,FOOD,mixed_language,hard,""ой, он вообще что eat pls quick"",latin_mix,1"
+T4-0493,CHARACTER,short_child,hard,сом злой сом вообще!!?,punct_noise,1
+"T4-0494,IDENTIFICATION,mixed_language,hard,ну кто это pls fast!!,""latin_mix, punct_noise"",2"
+"T4-0495,SIZE,mixed_language,hard,""эм, этот акула большой pls honestly?"",latin_mix,3"
+"T4-0496,FOOD,mixed_language,hard,ну аон eat рыбок pls fast,""asr_like, latin_mix, typo_like"",1"
+"T4-0497,CHARACTER,short_child,simple,добрый?!!,""punct_noise, short_form"",1"
+"T4-0498,CHARACTER,short_child,hard,играет акула вообще!!,""punct_noise, short_form"",1"
+"T4-0499,FOOD,typo_noise,medium,""слушай, он кушае рыбок? вообще"",typo_like,2"
+"T4-0500,FOOD,typo_noise,hard,""ой, он ест рыбок?? морской конёк"",punct_noise,5"
+"T4-0501,FOOD,short_child,simple,креветка што кушает...?,""punct_noise, short_form"",2"
+"T4-0502,IDENTIFICATION,mixed_language,medium,""эм, это тюлень или кто please?"",latin_mix,2"
+T4-0503,IDENTIFICATION,mixed_language,simple,ну eto акула или kto?,latin_mix,1
+T4-0504,FOOD,asr_noise,simple,а а кит ког о кушает!!,punct_noise,2
+"T4-0505,FOOD,mixed_language,hard,""слушай, он вообще хищный pls quick!!"",""latin_mix, punct_noise"",1"
+"T4-0506,IDENTIFICATION,short_child,simple,это kto??,""latin_mix, punct_noise, short_form"",1"
+"T4-0507,IDENTIFICATION,asr_noise,medium,""мне кажется, kto это мне"",latin_mix,1"
+"T4-0508,IDENTIFICATION,mixed_language,hard,""слушай, это краб или кто pls quick!!"",""latin_mix, punct_noise"",3"
+"T4-0509,IDENTIFICATION,mixed_language,simple,как называется скат??!!,""punct_noise, short_form"",2"
+"T4-0510,IDENTIFICATION,typo_noise,simple,""слушай, это дельфин иле кто?!!"",punct_noise,3"
+"T4-0511,FOOD,mixed_language,simple,""эм, а осьминог водоросли eat?"",latin_mix,1"
+T4-0512,FOOD,mixed_language,medium,ну осьминог рыбок ест please?,latin_mix,3
+"T4-0513,SIZE,asr_noise,simple,""эм, этот морской конек маленький!!"",punct_noise,4"
+"T4-0514,REACTION,mixed_language,simple,""really nice, этот тюлень классный!!"",""latin_mix, punct_noise"",1"
+"T4-0515,SIZE,mixed_language,simple,""эм, etoт морской конёк маленький?"",latin_mix,3"
+T4-0516,FOOD,mixed_language,hard,ну он eat рыбок pls fast,latin_mix,2
+"T4-0517,REACTION,mixed_language,simple,""very beautiful, этот медуза классный!!"",""latin_mix, punct_noise"",1"
+"T4-0518,CHARACTER,short_child,simple,он кусается...?!!,""punct_noise, short_form"",1"
+"T4-0519,IDENTIFICATION,short_child,simple,как называется???,""punct_noise, short_form"",1"
+T4-0520,CHARACTER,short_child,hard,играет акула вообще?,short_form,1
+"T4-0521,REACTION,punctuation_noise,medium,НИЧЕГО СЕБЕ??!!! ВОТ ЭТО ДА!?!! Прям вау!,""punct_noise, typo_like"",2"
+"T4-0522,IDENTIFICATION,mixed_language,hard,eto морской каонёк или kto pls quick,""latin_mix, typo_like"",1"
+"T4-0523,SIZE,asr_noise,hard,""слушай, аон большой тюлень?"",""asr_like, typo_like"",1"
+T4-0524,SIZE,mixed_language,medium,ну этот сом балшой please?,latin_mix,2
+T4-0525,IDENTIFICATION,typo_noise,medium,как его зовут ну!!,punct_noise,3
+"T4-0526,REACTION,mixed_language,hard,""so pretty, этат акула so cute! акула вообще"",latin_mix,1"
+"T4-0527,SIZE,short_child,medium,медуза большой скажи...?!!,""punct_noise, short_form"",1"
+T4-0528,IDENTIFICATION,asr_noise,simple,черепаха или кто,short_form,2
+"T4-0529,IDENTIFICATION,typo_noise,medium,а эта кто?? ага,""asr_like, punct_noise, short_form"",2"
+"T4-0530,CHARACTER,asr_noise,simple,""скажите, акула умный как я!!"",punct_noise,2"
+"T4-0531,CHARACTER,typo_noise,hard,""эм, он играет как-то лобстер?!!"",punct_noise,3"
+T4-0532,SIZE,typo_noise,simple,этат скат балшой,short_form,1
+T4-0533,FOOD,short_child,hard,что ест краб скажи!!,punct_noise,2
+"T4-0534,REACTION,mixed_language,medium,""so cool, этат краб классный! Супер!"",""latin_mix, typo_like"",1"
+"T4-0535,CHARACTER,mixed_language,simple,""эм, черепаха может укусить??"",punct_noise,1"
+"T4-0536,SIZE,typo_noise,hard,""ой, он агромный? морской конёк!!"",punct_noise,3"
+T4-0537,SIZE,mixed_language,hard,ну он huge pls fast,latin_mix,1
+"T4-0538,IDENTIFICATION,asr_noise,hard,""слушай, это краб или кто акула!!?"",punct_noise,4"
+"T4-0539,FOOD,asr_noise,hard,""эм, вообще хищный лобстер!!"",punct_noise,1"
+"T4-0540,CHARACTER,mixed_language,hard,""скажите, а скат умный как я pls now?"",latin_mix,2"
+"T4-0541,IDENTIFICATION,short_child,medium,как называется скажи...?!!,""punct_noise, short_form"",1"
+"T4-0542,SIZE,mixed_language,medium,акула крупный please??,""latin_mix, punct_noise, short_form"",1"
+T4-0543,FOOD,mixed_language,hard,он вообще what ест pls quick?,latin_mix,2
+T4-0544,SIZE,asr_noise,simple,он большой,short_form,2
+"T4-0545,REACTION,mixed_language,simple,""wow, этот морская звезда so cute!!"",""latin_mix, punct_noise"",2"
+"T4-0546,SIZE,asr_noise,hard,""слушай, аон большой тюлень!!"",""asr_like, punct_noise, typo_like"",1"
+"T4-0547,CHARACTER,mixed_language,simple,""слушай, а медуза smart как я?"",latin_mix,1"
+T4-0548,IDENTIFICATION,asr_noise,simple,а эта что з а кит?,asr_like,2
+"T4-0549,CHARACTER,mixed_language,simple,а этот краб kind или злой??,""latin_mix, punct_noise"",2"
+"T4-0550,FOOD,mixed_language,medium,ну а морской каонёк водоросли ест please?,""latin_mix, typo_like"",2"
+"T4-0551,SIZE,asr_noise,hard,""скажите, это т черепаха большой креветка!!"",punct_noise,4"
+"T4-0552,FOOD,short_child,simple,медуза што кушает??!!,""punct_noise, short_form"",1"
+T4-0553,FOOD,mixed_language,medium,ну а морской конёк водоросли ест please?,latin_mix,3
+T4-0554,FOOD,short_child,simple,осьминог ест рыбок!,short_form,3
+"T4-0555,REACTION,punctuation_noise,hard,КРУТО???!! ВОТ ЭТО ДА!?!! кит наверно,""punct_noise, typo_like"",3"
+"T4-0556,CHARACTER,typo_noise,medium,а он умный?? ага,""punct_noise, short_form"",1"
+"T4-0557,SIZE,mixed_language,simple,""слушай, а дельфин вообще big или нет?!!"",""latin_mix, punct_noise"",1"
+"T4-0558,IDENTIFICATION,typo_noise,simple,ну кто эта?,""asr_like, short_form"",2"
+"T4-0559,REACTION,punctuation_noise,medium,ВАУ!!!! СУПЕР!!!?! Мне нравится!,""punct_noise, typo_like"",1"
+"T4-0560,SIZE,mixed_language,medium,""скажите, etoт черепаха big please??"",""latin_mix, punct_noise"",1"
+T4-0561,IDENTIFICATION,mixed_language,hard,а это што за морская звезда pls now?,latin_mix,2
+"T4-0562,IDENTIFICATION,typo_noise,medium,""скажите, эта осьминог или кто эээ"",asr_like,3"
+"T4-0563,REACTION,mixed_language,medium,""very beautiful, этот медуза прям wow! Прям вау!?"",""latin_mix, typo_like"",2"
+"T4-0564,CHARACTER,asr_noise,hard,""мне кажетс я, а креветка умный как я осьминог!!"",punct_noise,3"
+"T4-0565,CHARACTER,mixed_language,simple,""мне кажется, морская звезда kind вообще??!!"",""latin_mix, punct_noise"",1"
+"T4-0566,REACTION,mixed_language,medium,""amazing, этот лобстер so cute! Супер!?"",""latin_mix, typo_like"",2"
+"T4-0567,REACTION,mixed_language,hard,""super, этот скат классный!! скат прям"",""latin_mix, punct_noise"",2"
+"T4-0568,REACTION,punctuation_noise,medium,ОФИГЕТЬ??!! ВОТ ЭТО ДА!?!! Прям вау!,""punct_noise, typo_like"",2"
+"T4-0569,SIZE,mixed_language,hard,""ой, он огромный pls fast"",latin_mix,2"
+T4-0570,CHARACTER,typo_noise,medium,а он умный? ага,short_form,1
+"T4-0571,SIZE,mixed_language,simple,он big?!!,""latin_mix, punct_noise, short_form"",1"
+T4-0572,FOOD,mixed_language,simple,ну скат рыбок eat?,latin_mix,2
+"T4-0573,IDENTIFICATION,typo_noise,hard,кто эта краб!!,""asr_like, punct_noise, short_form"",3"
+"T4-0574,IDENTIFICATION,typo_noise,medium,""скажите, эта kto просто"",""asr_like, latin_mix"",1"
+"T4-0575,IDENTIFICATION,typo_noise,hard,ну что эта за штука дельфин!!,""asr_like, punct_noise"",2"
+"T4-0576,CHARACTER,typo_noise,simple,ну он спокойный!!,""punct_noise, short_form"",1"
+"T4-0577,CHARACTER,typo_noise,hard,""ой, кит добрый вообще?? сом"",punct_noise,3"
+"T4-0578,IDENTIFICATION,mixed_language,medium,""скажите, как называется черепаха please?"",latin_mix,2"
+"T4-0579,REACTION,mixed_language,simple,""amazing, этот морской каонёк beautiful!"",""latin_mix, typo_like"",2"
+"T4-0580,SIZE,mixed_language,simple,""ой, etoт морская звезда маленький??"",""latin_mix, punct_noise"",2"
+"T4-0581,SIZE,typo_noise,simple,""слушай, а дельфин вообще большой иле нет?!!"",punct_noise,2"
+"T4-0582,REACTION,punctuation_noise,hard,ОФИГЕТЬ!!!??! СОМ!!! сом вообще,""punct_noise, typo_like"",1"
+"T4-0583,IDENTIFICATION,asr_noise,hard,""ой, к то это морской конёк!!"",punct_noise,3"
+"T4-0584,SIZE,mixed_language,medium,""слушай, лобстер крупный please?!!"",""latin_mix, punct_noise"",1"
+"T4-0585,REACTION,punctuation_noise,hard,ОГО!!!! ПРЯМ КЛАСС!!!! черепаха как думаешь,""punct_noise, typo_like"",2"
+"T4-0586,REACTION,mixed_language,medium,""super, этот скат beautiful! Красиво!"",""latin_mix, typo_like"",3"
+"T4-0587,IDENTIFICATION,mixed_language,medium,ну это что за морской каонёк please?,""latin_mix, typo_like"",2"
+"T4-0588,IDENTIFICATION,mixed_language,medium,""мне кажется, как name этаго дельфин please?"",""latin_mix, typo_like"",2"
+T4-0589,SIZE,asr_noise,medium,а он большой ага,short_form,2
+"T4-0590,REACTION,mixed_language,medium,""very beautiful, этот медуза прям wow!! Прям вау!?"",""latin_mix, punct_noise, typo_like"",2"
+"T4-0591,SIZE,short_child,medium,огромный вообще?!!,""punct_noise, short_form"",1"
+"T4-0592,FOOD,typo_noise,medium,""скажите, он кушает рыбок просто!!"",punct_noise,3"
+"T4-0593,SIZE,mixed_language,medium,""слушай, лобстер крупный please??"",""latin_mix, punct_noise"",1"
+"T4-0594,CHARACTER,mixed_language,medium,""скажите, он спокойный please?!!"",""latin_mix, punct_noise"",1"
+"T4-0595,FOOD,typo_noise,hard,""мне кажется, а креветка кого кушает?? осьминог"",punct_noise,3"
+"T4-0596,CHARACTER,mixed_language,simple,""скажите, а акула smart как я?!!"",""latin_mix, punct_noise"",2"
+"T4-0597,IDENTIFICATION,short_child,medium,кто это наверно???,""punct_noise, short_form"",2"
+"T4-0598,SIZE,short_child,simple,лобстер большой??,""punct_noise, short_form"",2"
+"T4-0599,SIZE,short_child,simple,большой!!,""punct_noise, short_form"",1"
+"T4-0600,REACTION,mixed_language,hard,""so pretty, этот креветка прям wow!! креветка щас"",""latin_mix, punct_noise"",2"
+"T4-0601,CHARACTER,asr_noise,medium,""ой, этот морская звезда игривый мне!!"",punct_noise,2"
+T4-0602,IDENTIFICATION,short_child,simple,кто это!?,short_form,2
+"T4-0603,CHARACTER,typo_noise,simple,""скажите, он умный"",short_form,1"
+"T4-0604,FOOD,mixed_language,hard,""слушай, etoт кит what кушае pls honestly?"",""latin_mix, typo_like"",1"
+T4-0605,SIZE,short_child,simple,скат крупный?,short_form,1
+"T4-0606,FOOD,typo_noise,medium,""скажите, он вообще что ест эээ!!"",punct_noise,2"
+"T4-0607,FOOD,short_child,simple,креветка што кушае...?,""punct_noise, short_form, typo_like"",1"
+T4-0608,IDENTIFICATION,typo_noise,simple,ну кто это?,short_form,2
+"T4-0609,IDENTIFICATION,typo_noise,medium,""эм, это kto ну?"",""latin_mix, short_form"",1"
+"T4-0610,SIZE,mixed_language,medium,ну этот сом балшой please?!!,""latin_mix, punct_noise"",2"
+"T4-0611,SIZE,asr_noise,medium,""эм , аон большой ну"",""asr_like, typo_like"",1"
+T4-0612,IDENTIFICATION,short_child,hard,как называется лобстер да!!,punct_noise,2
+T4-0613,IDENTIFICATION,asr_noise,medium,а э то медуза или кто мне!!?,punct_noise,1
+"T4-0614,SIZE,mixed_language,hard,""слушай, etoт кит big pls honestly!!"",""latin_mix, punct_noise"",1"
+"T4-0615,CHARACTER,typo_noise,simple,ну он добрый!!?,""punct_noise, short_form"",2"
+"T4-0616,SIZE,typo_noise,simple,ну он огромный!!,""punct_noise, short_form"",2"
+"T4-0617,SIZE,typo_noise,hard,""ой, он агромный?? морской конёк"",punct_noise,3"
+T4-0618,FOOD,mixed_language,medium,а он вообще хищный please?,latin_mix,1
+"T4-0619,REACTION,mixed_language,simple,""really nice, этот дельфин очень nice!"",latin_mix,2"
+T4-0620,SIZE,short_child,hard,сом крупный сом вообще!!,punct_noise,1
+"T4-0621,CHARACTER,typo_noise,medium,""слушай, он умный? вообще!!"",punct_noise,1"
+"T4-0622,FOOD,short_child,simple,что ест??,""punct_noise, short_form"",1"
+T4-0623,IDENTIFICATION,mixed_language,hard,eto морской конёк или kto pls quick?,latin_mix,2
+T4-0624,IDENTIFICATION,short_child,hard,эта медуза медуза да?,asr_like,1
+"T4-0625,FOOD,typo_noise,medium,""ой, а краб кого кушае? вообще"",typo_like,1"
+"T4-0626,FOOD,short_child,medium,что ест щас...?!!,""punct_noise, short_form"",1"
+"T4-0627,FOOD,mixed_language,simple,ну он вообще what ест?!!,""latin_mix, punct_noise"",2"
+"T4-0628,FOOD,asr_noise,medium,""скажите, кушает рыбок просто!!"",punct_noise,2"
+"T4-0629,IDENTIFICATION,typo_noise,medium,""слушай, как его зовут? ага!!"",punct_noise,3"
+"T4-0630,FOOD,mixed_language,hard,""ой, он ест рыбок pls fast"",latin_mix,3"
+"T4-0631,CHARACTER,typo_noise,hard,""мне кажется, медуза можит укусить?? черепаха"",punct_noise,1"
+T4-0632,REACTION,short_child,hard,ого скат прям?,short_form,1
+"T4-0633,IDENTIFICATION,mixed_language,medium,""слушай, это кто please??"",""latin_mix, punct_noise"",2"
+"T4-0634,CHARACTER,mixed_language,simple,""слушай, а медуза smart как я??"",""latin_mix, punct_noise"",1"
+"T4-0635,SIZE,short_child,simple,лобстер балшой???,""punct_noise, short_form"",1"
+"T4-0636,REACTION,mixed_language,hard,""so cool, этот черепаха beautiful! черепаха как думаешь?"",latin_mix,3"
+"T4-0637,FOOD,typo_noise,medium,""ой, этот морская звезда што кушает? мне!!"",punct_noise,3"
+"T4-0638,SIZE,typo_noise,medium,""скажите, он балшой просто!!?"",punct_noise,1"
+T4-0639,SIZE,typo_noise,simple,а черепаха вообще балшой или нет!!,punct_noise,1
+"T4-0640,FOOD,typo_noise,medium,""мне кажется, этот дельфин хищный?? ага"",punct_noise,2"
+T4-0641,CHARACTER,asr_noise,hard,ну осьминог добрый дельфин!!,punct_noise,3
+"T4-0642,SIZE,asr_noise,simple,""слуша й, а дельфин вообще большой или нет!!"",punct_noise,2"
+"T4-0643,SIZE,asr_noise,hard,""мне кажется, аон п рям большой осьминог"",""asr_like, typo_like"",2"
+"T4-0644,SIZE,mixed_language,medium,""слушай, он большой please?"",latin_mix,2"
+"T4-0645,CHARACTER,short_child,medium,кит добрый щас...?,""punct_noise, short_form"",2"
+"T4-0646,SIZE,asr_noise,hard,""скажите, эта т черепаха большой креветка"",asr_like,4"
+"T4-0647,IDENTIFICATION,typo_noise,hard,""слушай, это kto? тюлень!!"",""latin_mix, punct_noise"",1"
+"T4-0648,CHARACTER,short_child,simple,скат добрый!!?,""punct_noise, short_form"",2"
+T4-0649,IDENTIFICATION,typo_noise,hard,а как завут этаго лобстер? скат,typo_like,3
+T4-0650,IDENTIFICATION,asr_noise,hard,кто это краб?,short_form,3
+"T4-0651,IDENTIFICATION,mixed_language,simple,""эм, кто это вообще?!!"",punct_noise,2"
+"T4-0652,IDENTIFICATION,short_child,simple,это кто???,""punct_noise, short_form"",2"
+"T4-0653,SIZE,mixed_language,hard,""скажите, он прям большой pls now"",latin_mix,2"
+"T4-0654,IDENTIFICATION,typo_noise,hard,""ой, кто эта? морской конёк"",asr_like,4"
+T4-0655,FOOD,short_child,hard,хищный черепаха как думаешь!!,punct_noise,2
+T4-0656,CHARACTER,short_child,hard,играет креветка щас,short_form,1
+"T4-0657,CHARACTER,mixed_language,simple,этот скат игривый?!!,""punct_noise, short_form"",2"
+"T4-0658,IDENTIFICATION,mixed_language,hard,""эм, как называется акула pls honestly!!"",""latin_mix, punct_noise"",2"
+T4-0659,CHARACTER,mixed_language,hard,ну осьминог добрый вообще pls tell me,latin_mix,2
+"T4-0660,CHARACTER,asr_noise,medium,""эм, он у мный ну"",short_form,1"
+"T4-0661,IDENTIFICATION,mixed_language,medium,""мне кажется, eto what за креветка please??"",""latin_mix, punct_noise"",1"
+"T4-0662,REACTION,mixed_language,simple,""amazing, этот лобстер очень nice!"",latin_mix,2"
+"T4-0663,SIZE,short_child,medium,маленький щас...?,""punct_noise, short_form"",1"
+T4-0664,CHARACTER,short_child,simple,он кусается!,short_form,1
+"T4-0665,SIZE,typo_noise,simple,этат скат балшой?!!,""punct_noise, short_form"",1"
+"T4-0666,REACTION,punctuation_noise,simple,КРУТО!!!! СУПЕР!!!?!,""punct_noise, short_form, typo_like"",1"
+"T4-0667,SIZE,mixed_language,medium,""эм, он big please??"",""latin_mix, punct_noise"",1"
+T4-0668,FOOD,typo_noise,simple,он вообще хищный?,short_form,1
+T4-0669,SIZE,typo_noise,medium,акула крупный просто?,short_form,1
+"T4-0670,REACTION,punctuation_noise,simple,КЛАСС??!! ВОТ ЭТО ДА!?!!,""punct_noise, typo_like"",1"
+"T4-0671,FOOD,mixed_language,medium,""эм, аон кушае рыбок please?"",""asr_like, latin_mix, typo_like"",1"
+"T4-0672,CHARACTER,mixed_language,simple,""скажите, он умный??"",""punct_noise, short_form"",1"
+T4-0673,IDENTIFICATION,short_child,hard,тюлень эта тюлень прям?,asr_like,1
+"T4-0674,REACTION,punctuation_noise,hard,КЛАСС!!!1! КАКОЙ КРАСИВЫЙ??!! лобстер да,""punct_noise, typo_like"",1"
+"T4-0675,CHARACTER,short_child,medium,он кусается вообще?!!,""punct_noise, short_form"",1"
+"T4-0676,REACTION,mixed_language,medium,""so cool, этот краб классный! Супер!"",""latin_mix, typo_like"",2"
+"T4-0677,SIZE,asr_noise,medium,""скажите, осьминог вообще огромный или нет эээ!!?"",punct_noise,2"
+"T4-0678,FOOD,short_child,simple,дельфин что кушает??!!,""punct_noise, short_form"",2"
+"T4-0679,IDENTIFICATION,typo_noise,hard,""ой, што это за штука? сом!!"",punct_noise,2"
+"T4-0680,CHARACTER,mixed_language,hard,""ой, он добрый pls fast"",latin_mix,2"
+"T4-0681,REACTION,mixed_language,hard,""very beautiful, этот сом классный! сом вообще"",latin_mix,2"
+"T4-0682,SIZE,mixed_language,simple,""скажите, он балшой?"",short_form,1"
+"T4-0683,FOOD,typo_noise,hard,""скажите, а скат кого кушает медуза!!"",punct_noise,2"
+"T4-0684,IDENTIFICATION,mixed_language,medium,""мне кажется, как name этого дельфин please?"",latin_mix,2"
+"T4-0685,IDENTIFICATION,typo_noise,medium,""слушай, как его зовут?? ага"",punct_noise,3"
+"T4-0686,FOOD,mixed_language,hard,""слушай, он вообще хищный pls quick"",latin_mix,1"
+"T4-0687,FOOD,asr_noise,hard,""слушай, аон кушает рыбок тюлень"",""asr_like, typo_like"",2"
+"T4-0688,REACTION,punctuation_noise,medium,КРУТО!!!!?! СКАТ!!! Красиво!,""punct_noise, short_form, typo_like"",3"
+"T4-0689,FOOD,asr_noise,simple,""ой, аон ест рыбок"",""asr_like, typo_like"",2"
+T4-0690,CHARACTER,mixed_language,simple,а этат краб kind или злой?,latin_mix,1
+"T4-0691,IDENTIFICATION,asr_noise,simple,""ой, кто эта"",""asr_like, short_form"",2"
+"T4-0692,IDENTIFICATION,short_child,medium,эта кто щас...??,""asr_like, punct_noise, short_form"",2"
+T4-0693,FOOD,typo_noise,simple,а дельфин чем питается??,punct_noise,1
+"T4-0694,CHARACTER,typo_noise,medium,""мне кажется, он спокойный? вообще!!"",punct_noise,1"
+T4-0695,CHARACTER,mixed_language,medium,ну этот сом добрый или злой please?,latin_mix,3
+"T4-0696,REACTION,punctuation_noise,hard,КЛАСС!!!??! МОРСКОЙ КОНЁК!!! морской каонёк или нет,""punct_noise, typo_like"",2"
+"T4-0697,SIZE,short_child,simple,акула крупный??,""punct_noise, short_form"",1"
+T4-0698,FOOD,short_child,hard,рыбок ест сом вообще!!,punct_noise,3
+"T4-0699,IDENTIFICATION,typo_noise,medium,а это kto? ага,""latin_mix, short_form"",1"
+"T4-0700,SIZE,short_child,simple,краб большой??!!,""punct_noise, short_form"",2"
+T4-0701,FOOD,mixed_language,hard,а а морская звезда водоросли ест pls now,latin_mix,2
+"T4-0702,FOOD,short_child,medium,кого кушает да??!!,""punct_noise, short_form"",1"
+"T4-0703,IDENTIFICATION,short_child,medium,эта кто наверно??,""asr_like, punct_noise, short_form"",2"
+"T4-0704,IDENTIFICATION,typo_noise,medium,""эм, эта кто ну"",""asr_like, short_form"",2"
+T4-0705,SIZE,short_child,medium,огромный или нет!,short_form,1
+T4-0706,SIZE,mixed_language,hard,а этот лобстер small pls honestly,latin_mix,2
+T4-0707,CHARACTER,short_child,hard,спокойный лобстер да?,short_form,1
+"T4-0708,IDENTIFICATION,asr_noise,simple,это кто!!?,""punct_noise, short_form"",2"
+"T4-0709,SIZE,short_child,medium,маленький щас...?!!,""punct_noise, short_form"",1"
+"T4-0710,SIZE,mixed_language,simple,""скажите, он большой??"",""punct_noise, short_form"",2"
+"T4-0711,FOOD,asr_noise,medium,""слушай, лобстер рыбок ест мне!!"",punct_noise,3"
+"T4-0712,CHARACTER,mixed_language,simple,""эм, черепаха может укусить?!!"",punct_noise,1"
+"T4-0713,IDENTIFICATION,short_child,medium,эта медуза скажи...?!!,""asr_like, punct_noise, short_form"",1"
+T4-0714,CHARACTER,mixed_language,hard,ну он добрый pls fast,latin_mix,2
+T4-0715,IDENTIFICATION,typo_noise,simple,ну что это за штука!!,punct_noise,1
+T4-0716,FOOD,typo_noise,simple,ну он ест рыбак,short_form,2
+"T4-0717,IDENTIFICATION,mixed_language,medium,""ой, что это за штука please??"",""latin_mix, punct_noise"",1"
+"T4-0718,SIZE,mixed_language,hard,а аон прям большой pls now,""asr_like, latin_mix, typo_like"",1"
+"T4-0719,CHARACTER,mixed_language,simple,""скажите, он умный?!!"",""punct_noise, short_form"",1"
+T4-0720,SIZE,short_child,medium,большой прям!,short_form,1
+"T4-0721,SIZE,asr_noise,hard,""слушай, аон большой тюлень"",""asr_like, typo_like"",1"
+"T4-0722,REACTION,mixed_language,medium,""amazing, этат морской конёк классный! Мне нравится!"",""latin_mix, typo_like"",2"
+"T4-0723,CHARACTER,short_child,simple,кит добрый??,""punct_noise, short_form"",2"
+"T4-0724,SIZE,mixed_language,simple,""ой, etoт морская звезда маленький?!!"",""latin_mix, punct_noise"",2"
+T4-0725,SIZE,short_child,hard,больше меня креветка щас!!,punct_noise,1
+"T4-0726,REACTION,punctuation_noise,simple,ВАУ??!! ВОТ ЭТО ДА!?!!,""punct_noise, typo_like"",2"
+"T4-0727,CHARACTER,typo_noise,medium,ну а морской каонёк вредный эээ!!,""punct_noise, typo_like"",1"
+"T4-0728,FOOD,mixed_language,hard,аон вообще what ест pls quick,""asr_like, latin_mix, typo_like"",1"
+"T4-0729,IDENTIFICATION,asr_noise,simple,""скажите, што за акула!!"",punct_noise,1"
+"T4-0730,IDENTIFICATION,typo_noise,medium,а эта медуза или кто? мне!!,""asr_like, punct_noise"",2"
+"T4-0731,REACTION,mixed_language,medium,""amazing, этот морской конёк классный!! Мне нравится!?"",""latin_mix, punct_noise, typo_like"",3"
+"T4-0732,CHARACTER,mixed_language,hard,""скажите, а скат умный как я pls now"",latin_mix,2"
+"T4-0733,FOOD,asr_noise,simple,""мне кажется, морская звезда рыбок ест!!"",punct_noise,3"
+T4-0734,FOOD,typo_noise,medium,акула рыбок ест просто!!,punct_noise,3
+"T4-0735,CHARACTER,typo_noise,medium,""ой, этот морская звезда игривый?? мне"",punct_noise,2"
+"T4-0736,CHARACTER,typo_noise,hard,""слушай, аон играет как-то? акула"",""asr_like, typo_like"",2"
+"T4-0737,FOOD,mixed_language,hard,""скажите, а скат кого кушае pls now!!"",""latin_mix, punct_noise, typo_like"",1"
+"T4-0738,FOOD,typo_noise,medium,""слушай, аон кушает рыбок? вообще"",""asr_like, typo_like"",2"
+"T4-0739,SIZE,mixed_language,hard,""скажите, он прям балшой pls now?"",latin_mix,1"
+"T4-0740,FOOD,asr_noise,medium,""скажите, вообще чо ест эээ?!!"",punct_noise,1"
+"T4-0741,IDENTIFICATION,mixed_language,medium,""скажите, это осьминог или кто please??"",""latin_mix, punct_noise"",3"
+T4-0742,IDENTIFICATION,asr_noise,medium,а kto это вообще вообще,latin_mix,1
+"T4-0743,FOOD,mixed_language,hard,""ой, аон ест рыбок pls fast"",""asr_like, latin_mix, typo_like"",2"
+"T4-0744,IDENTIFICATION,typo_noise,simple,эта кто,""asr_like, short_form"",2"
+"T4-0745,IDENTIFICATION,asr_noise,medium,""мне кажется, это кит или кто вообще!!"",punct_noise,3"
+"T4-0746,IDENTIFICATION,mixed_language,simple,""эм, это что за осьминог??!!"",punct_noise,2"
+"T4-0747,CHARACTER,mixed_language,simple,""ой, etoт морская звезда игривый??"",""latin_mix, punct_noise"",1"
+"T4-0748,REACTION,short_child,medium,круто прям!!,""punct_noise, short_form"",1"
+"T4-0749,REACTION,punctuation_noise,simple,НИЧЕГО СЕБЕ!!!!?! АКУЛА!!!,""punct_noise, short_form, typo_like"",1"
+"T4-0750,FOOD,short_child,simple,осьминог ест рыбок!!,""punct_noise, short_form"",3"
+"T4-0751,FOOD,typo_noise,simple,ну аон ваще что ест,""asr_like, typo_like"",1"
+"T4-0752,REACTION,mixed_language,simple,""super, этат кит прям wow!?"",latin_mix,1"
+T4-0753,IDENTIFICATION,typo_noise,hard,а как завут этого лобстер?? скат!!,punct_noise,3
+"T4-0754,IDENTIFICATION,mixed_language,simple,""эм, кто это вообще??"",punct_noise,2"
+"T4-0755,IDENTIFICATION,typo_noise,simple,эта черепаха или кто!!,""asr_like, punct_noise"",3"
+"T4-0756,FOOD,short_child,simple,медуза что кушает??,""punct_noise, short_form"",1"
+"T4-0757,FOOD,typo_noise,simple,""эм, этот морской каонёк что кушаит!!"",""punct_noise, typo_like"",2"
+"T4-0758,IDENTIFICATION,short_child,simple,кто вообще...?,""punct_noise, short_form"",1"
+"T4-0759,IDENTIFICATION,short_child,medium,дельфин эта да???,""asr_like, punct_noise, short_form"",2"
+"T4-0760,REACTION,mixed_language,simple,""so cool, этат краб beautiful!!"",""latin_mix, punct_noise"",1"
+T4-0761,FOOD,typo_noise,simple,ну он ест рыбак!!,punct_noise,2
+"T4-0762,CHARACTER,asr_noise,simple,""эм, осьминог вредный"",short_form,1"
+"T4-0763,REACTION,short_child,simple,вау...?,""punct_noise, short_form"",1"
+"T4-0764,IDENTIFICATION,mixed_language,hard,""слушай, это краб или кто pls quick?"",latin_mix,3"
+"T4-0765,CHARACTER,mixed_language,simple,""скажите, а акула smart как я??"",""latin_mix, punct_noise"",2"
+"T4-0766,CHARACTER,mixed_language,simple,ну он kind?,""latin_mix, short_form"",1"
+"T4-0767,FOOD,mixed_language,medium,а этот лобстер что кушае please??,""latin_mix, punct_noise, typo_like"",2"
+"T4-0768,CHARACTER,typo_noise,medium,""ой, а краб умный как я?? вообще"",punct_noise,2"
+T4-0769,CHARACTER,short_child,hard,играет акула вообще,short_form,1
+"T4-0770,SIZE,mixed_language,simple,""ой, он huge?"",""latin_mix, short_form"",1"
+"T4-0771,REACTION,mixed_language,hard,""very beautiful, этат сом классный! сом вообще"",latin_mix,1"
+T4-0772,REACTION,short_child,simple,красиво!,short_form,1
+T4-0773,CHARACTER,typo_noise,medium,акула добры вообще просто!!,punct_noise,1
+T4-0774,SIZE,short_child,medium,осьминог крупный как думаешь??,punct_noise,2
+T4-0775,SIZE,typo_noise,medium,а он большой? ага!!,punct_noise,2
+"T4-0776,SIZE,short_child,medium,креветка большой да???!!,""punct_noise, short_form"",2"
+T4-0777,SIZE,short_child,medium,большой или нет!?,short_form,1
+"T4-0778,IDENTIFICATION,typo_noise,medium,""эм, эта кто ну?"",""asr_like, short_form"",2"
+"T4-0779,SIZE,mixed_language,medium,""эм, он big please?"",latin_mix,1"
+"T4-0780,SIZE,mixed_language,simple,а он прям big?,""latin_mix, short_form"",1"
+T4-0781,FOOD,short_child,medium,кит что кушает щас...??,punct_noise,2
+T4-0782,IDENTIFICATION,short_child,medium,кто это как думаешь??,punct_noise,3
+"T4-0783,SIZE,typo_noise,medium,""мне кажется, этот дельфин маленький?? ага"",punct_noise,3"
+T4-0784,SIZE,mixed_language,hard,а он прям большой pls now?,latin_mix,2
+"T4-0785,CHARACTER,asr_noise,simple,""слушай, этот креветка игривый!!"",punct_noise,2"
+"T4-0786,IDENTIFICATION,mixed_language,simple,""эм, кто эта вообще?"",asr_like,2"
+"T4-0787,REACTION,punctuation_noise,simple,НИЧЕГО СЕБЕ!!!?! АКУЛА!!!,""punct_noise, short_form, typo_like"",1"
+"T4-0788,CHARACTER,mixed_language,simple,""скажите, он умный?"",short_form,1"
+"T4-0789,FOOD,mixed_language,medium,""мне кажется, этот дельфин хищный please??"",""latin_mix, punct_noise"",2"
+"T4-0790,CHARACTER,mixed_language,medium,""слушай, он умный please?!!"",""latin_mix, punct_noise"",1"
+"T4-0791,IDENTIFICATION,typo_noise,simple,как называется скат!!,""punct_noise, short_form"",2"
+T4-0792,IDENTIFICATION,mixed_language,medium,как его зовут please?,latin_mix,3
+"T4-0793,IDENTIFICATION,mixed_language,hard,а эта что за морская звезда pls now,""asr_like, latin_mix"",2"
+T4-0794,CHARACTER,mixed_language,hard,а этот лобстер игривый pls honestly?,latin_mix,2
+"T4-0795,IDENTIFICATION,short_child,simple,как зовут!!,""punct_noise, short_form"",2"
+"T4-0796,CHARACTER,mixed_language,medium,""скажите, etoт черепаха добрый или злой please?"",latin_mix,2"
+"T4-0797,SIZE,mixed_language,medium,а он большой please?!!,""latin_mix, punct_noise"",2"
+"T4-0798,CHARACTER,asr_noise,simple,""ой, он добрый"",short_form,2"
+T4-0799,FOOD,mixed_language,hard,а а морская звезда водоросли ест pls now?,latin_mix,2
+"T4-0800,IDENTIFICATION,typo_noise,hard,""ой, што это за штука?? сом"",punct_noise,2"
+"T4-0801,IDENTIFICATION,mixed_language,medium,""ой, как его зовут please??"",""latin_mix, punct_noise"",3"
+T4-0802,SIZE,typo_noise,medium,а а медуза вообще большой или нет?? мне,punct_noise,1
+"T4-0803,IDENTIFICATION,short_child,medium,как называется скажи...??!!,""punct_noise, short_form"",1"
+"T4-0804,SIZE,typo_noise,simple,""эм, этот морской конёк маленький!!"",punct_noise,4"
+"T4-0805,REACTION,mixed_language,medium,""wow, этот морская звезда beautiful! Супер!"",""latin_mix, typo_like"",2"
+"T4-0806,IDENTIFICATION,mixed_language,simple,""эм, как зовут etoго морской каонёк?"",""latin_mix, typo_like"",3"
+T4-0807,CHARACTER,typo_noise,simple,ну он добрый,short_form,2
+"T4-0808,IDENTIFICATION,typo_noise,simple,""эм, как зовут этого морской каонёк!!"",""punct_noise, typo_like"",3"
+"T4-0809,FOOD,typo_noise,hard,""слушай, он вообще хищный? акула!!"",punct_noise,2"
+"T4-0810,IDENTIFICATION,asr_noise,simple,""эм, что за осьминог!!"",punct_noise,1"
+"T4-0811,SIZE,mixed_language,medium,""эм, а тюлень вообще большой или нет please?"",latin_mix,1"
+T4-0812,IDENTIFICATION,short_child,simple,кто это!,short_form,2
+"T4-0813,FOOD,short_child,simple,кого кушает...??,""punct_noise, short_form"",1"
+"T4-0814,SIZE,typo_noise,medium,акула крупный просто!!,""punct_noise, short_form"",1"
+"T4-0815,SIZE,asr_noise,simple,""слушай, этот креветка балшой!!"",punct_noise,2"
+"T4-0816,FOOD,typo_noise,hard,""слушай, аон вообще хищный? акула!!"",""asr_like, punct_noise, typo_like"",1"
+"T4-0817,REACTION,mixed_language,medium,""really nice, этот тюлень прям wow! Очень!"",""latin_mix, typo_like"",1"
+T4-0818,CHARACTER,mixed_language,hard,ну осьминог добрый вообще pls tell me?,latin_mix,2
+"T4-0819,REACTION,punctuation_noise,hard,ВАУ!!1! КАКОЙ КРАСИВЫЙ??!! морская звезда скажи,""punct_noise, typo_like"",2"
+T4-0820,CHARACTER,mixed_language,simple,а этот краб kind или злой?,latin_mix,2
+"T4-0821,IDENTIFICATION,mixed_language,medium,""ой, што это за штука please?"",latin_mix,1"
+"T4-0822,IDENTIFICATION,short_child,simple,как называется??!!,""punct_noise, short_form"",1"
+T4-0823,FOOD,asr_noise,medium,а дельфин чем питается вообще?!!,punct_noise,1
+"T4-0824,CHARACTER,mixed_language,medium,""ой, а краб умный как я please??"",""latin_mix, punct_noise"",2"
+T4-0825,SIZE,typo_noise,medium,акула крупный просто,short_form,1
+T4-0826,CHARACTER,short_child,medium,добрый прям!,short_form,1
+"T4-0827,SIZE,asr_noise,simple,""слуша й, а дельфин вообще большой или нет!!?"",punct_noise,2"
+T4-0828,FOOD,short_child,hard,кого кушае креветка щас,typo_like,1
+"T4-0829,SIZE,asr_noise,hard,""скажите, прям большой медуза!!"",punct_noise,1"
+"T4-0830,SIZE,mixed_language,simple,""слушай, а дельфин вообще big или нет?"",latin_mix,1"
+T4-0831,CHARACTER,asr_noise,medium,а он умный ага?,short_form,1
+"T4-0832,SIZE,short_child,simple,скат крупный??,""punct_noise, short_form"",1"
+"T4-0833,FOOD,asr_noise,medium,""эм, куша ет рыбок ну!!"",punct_noise,1"
+"T4-0834,REACTION,mixed_language,medium,""so cool, этот краб классный! Супер!?"",""latin_mix, typo_like"",2"
+"T4-0835,FOOD,mixed_language,simple,""скажите, он кушает рыбок??"",punct_noise,3"
+"T4-0836,IDENTIFICATION,typo_noise,hard,""слушай, это краб иле kto? акула"",latin_mix,3"
+"T4-0837,SIZE,typo_noise,simple,""скажите, сом больше меня!!?"",punct_noise,1"
+T4-0838,CHARACTER,mixed_language,hard,а этот лобстер игривый pls honestly,latin_mix,2
+"T4-0839,SIZE,typo_noise,hard,""слушай, а краб вообще балшой иле нет? акула!!"",punct_noise,2"
+"T4-0840,SIZE,typo_noise,hard,""скажите, он прям балшой медуза!!"",punct_noise,1"
+"T4-0841,FOOD,asr_noise,simple,ну ест рыбок!!,""punct_noise, short_form"",2"
+"T4-0842,REACTION,punctuation_noise,medium,УХ ТЫ!!1! КАКОЙ КРАСИВЫЙ??!! Это мило!,""punct_noise, typo_like"",1"
+"T4-0843,CHARACTER,typo_noise,simple,""скажите, сом может укусить!!"",punct_noise,1"
+"T4-0844,CHARACTER,typo_noise,hard,аон спокойный кит,""asr_like, short_form, typo_like"",1"
+T4-0845,FOOD,typo_noise,medium,а он кушает рыбок?? ага,punct_noise,3
+"T4-0846,REACTION,punctuation_noise,medium,ОГО!!!?! ЧЕРЕПАХА!!! Красиво!,""punct_noise, short_form, typo_like"",2"
+"T4-0847,CHARACTER,mixed_language,medium,ну этот сом добрый или злой please??,""latin_mix, punct_noise"",3"
+"T4-0848,IDENTIFICATION,mixed_language,medium,что это за штука please??,""latin_mix, punct_noise"",1"
+"T4-0849,FOOD,asr_noise,hard,""ой, аон ест рыбок морской конёк!!"",""asr_like, punct_noise, typo_like"",4"
+"T4-0850,FOOD,mixed_language,medium,""слушай, он кушае рыбок please??"",""latin_mix, punct_noise, typo_like"",2"
+"T4-0851,FOOD,typo_noise,simple,он кушае рыбок!!,""punct_noise, short_form, typo_like"",2"
+T4-0852,IDENTIFICATION,mixed_language,medium,што это за штука please?,latin_mix,1
+"T4-0853,IDENTIFICATION,mixed_language,simple,ну eto акула или kto??,""latin_mix, punct_noise"",1"
+"T4-0854,SIZE,mixed_language,medium,он огромный please?!!,""latin_mix, punct_noise, short_form"",2"
+"T4-0855,FOOD,typo_noise,simple,""скажите, сом чем питается!!"",punct_noise,1"
+"T4-0856,FOOD,mixed_language,medium,""эм, он вообще predator please??"",""latin_mix, punct_noise"",1"
+T4-0857,FOOD,short_child,medium,морской каонёк ест рыбок как думаешь?,typo_like,4
+"T4-0858,IDENTIFICATION,typo_noise,medium,что эта за штука просто!!,""asr_like, punct_noise"",1"
+"T4-0859,FOOD,mixed_language,medium,""эм, он кушает рыбок please?"",latin_mix,3"
+T4-0860,IDENTIFICATION,mixed_language,hard,а это что за морская звезда pls now,latin_mix,2
+"T4-0861,CHARACTER,typo_noise,medium,""мне кажется, этот дельфин добрый иле злой?? ага"",punct_noise,3"
+"T4-0862,IDENTIFICATION,typo_noise,medium,""ой, как его завут? вообще!!"",punct_noise,2"
+"T4-0863,CHARACTER,asr_noise,medium,""эм, он у мный ну!!"",punct_noise,1"
+T4-0864,IDENTIFICATION,typo_noise,simple,а эта што за кит?,asr_like,2
+T4-0865,SIZE,typo_noise,hard,ну осьминог крупный дельфин!!,punct_noise,2
+"T4-0866,FOOD,typo_noise,hard,""эм, этот акула што кушаит морская звезда!!"",punct_noise,3"
+T4-0867,SIZE,mixed_language,medium,ну этат сом балшой please?,latin_mix,1
+T4-0868,IDENTIFICATION,asr_noise,hard,ну што за морской конек кит!!,punct_noise,3
+T4-0869,REACTION,short_child,simple,круто?,short_form,1
+T4-0870,SIZE,short_child,hard,морской конёк крупный морской конёк или нет!!,punct_noise,2
+T4-0871,CHARACTER,short_child,hard,спокойный морской конёк или нет!!,punct_noise,2
+"T4-0872,SIZE,asr_noise,hard,""скажите, эта т черепаха балшой креветка"",asr_like,3"
+"T4-0873,FOOD,typo_noise,simple,""скажите, а акула кого кушае!!"",""punct_noise, typo_like"",1"
+"T4-0874,IDENTIFICATION,mixed_language,medium,""ой, как его зовут please?!!"",""latin_mix, punct_noise"",3"
+"T4-0875,REACTION,mixed_language,medium,""wow, этат осьминог очень nice! Красиво!"",""latin_mix, typo_like"",2"
+"T4-0876,CHARACTER,typo_noise,simple,""слушай, а медуза умный как я??"",punct_noise,1"
+"T4-0877,SIZE,asr_noise,hard,""скажите, эта т черепаха большой креветка!!"",""asr_like, punct_noise"",4"
+"T4-0878,FOOD,short_child,simple,кого кушает??,""punct_noise, short_form"",1"
+"T4-0879,SIZE,asr_noise,medium,""мне кажется, а кит вообще огромный или нет вообще!!"",punct_noise,2"
+T4-0880,REACTION,short_child,hard,класс дельфин щас,short_form,1
+"T4-0881,CHARACTER,mixed_language,hard,""слушай, аон играет как-то pls quick"",""asr_like, latin_mix, typo_like"",1"
+"T4-0882,IDENTIFICATION,asr_noise,simple,эта kto,""asr_like, latin_mix, short_form"",1"
+"T4-0883,REACTION,mixed_language,medium,""wow, этот осьминог очень nice! Красиво!"",""latin_mix, typo_like"",3"
+"T4-0884,IDENTIFICATION,short_child,medium,кто это наверно??!!,""punct_noise, short_form"",2"
+"T4-0885,CHARACTER,mixed_language,simple,ну он kind??!!,""latin_mix, punct_noise, short_form"",1"
+"T4-0886,SIZE,short_child,medium,черепаха крупный прям!!,""punct_noise, short_form"",1"
+"T4-0887,IDENTIFICATION,mixed_language,hard,""эм, как называется акула pls honestly"",latin_mix,2"
+"T4-0888,SIZE,mixed_language,simple,""скажите, аон большой?"",""asr_like, short_form, typo_like"",1"
+"T4-0889,CHARACTER,asr_noise,hard,ну аон добрый креветка,""asr_like, typo_like"",2"
+"T4-0890,SIZE,short_child,medium,маленький наверно??!!,""punct_noise, short_form"",1"
+"T4-0891,FOOD,short_child,simple,кого кушает...?,""punct_noise, short_form"",1"
+T4-0892,FOOD,short_child,medium,краб что кушает наверно???!!,punct_noise,2
+"T4-0893,IDENTIFICATION,mixed_language,medium,""слушай, это kto please??"",""latin_mix, punct_noise"",1"
+"T4-0894,IDENTIFICATION,mixed_language,medium,""ой, как его зовут please?"",latin_mix,3"
+T4-0895,SIZE,short_child,hard,большой осьминог или нет!!,punct_noise,2
+"T4-0896,REACTION,punctuation_noise,simple,КЛАСС??!!! ВОТ ЭТО ДА!?!!,""punct_noise, typo_like"",1"
+"T4-0897,REACTION,mixed_language,medium,""really nice, этот тюлень прям wow!! Очень!?"",""latin_mix, punct_noise, typo_like"",1"
+"T4-0898,IDENTIFICATION,typo_noise,hard,""слушай, это краб иле кто?? акула"",punct_noise,4"
+"T4-0899,FOOD,mixed_language,simple,""ой, etoт морская звезда what кушает??"",""latin_mix, punct_noise"",2"
+"T4-0900,CHARACTER,mixed_language,medium,""эм, он играет как-то please?"",latin_mix,2"
+"T4-0901,IDENTIFICATION,typo_noise,medium,""скажите, эта осьминог или kto эээ"",""asr_like, latin_mix"",2"
+T4-0902,SIZE,short_child,hard,балшой осьминог или нет!!,punct_noise,1
+"T4-0903,SIZE,mixed_language,medium,""слушай, он балшой please?"",latin_mix,1"
+"T4-0904,IDENTIFICATION,typo_noise,hard,""мне кажется, это что за креветка?? осьминог"",punct_noise,3"
+"T4-0905,IDENTIFICATION,typo_noise,simple,эта кто?,""asr_like, short_form"",2"
+"T4-0906,IDENTIFICATION,mixed_language,medium,""скажите, это осьминог или kto please??"",""latin_mix, punct_noise"",2"
+"T4-0907,FOOD,mixed_language,medium,""мне кажется, а креветка кого кушае please?"",""latin_mix, typo_like"",1"
+"T4-0908,IDENTIFICATION,typo_noise,simple,ну кто это!!,""punct_noise, short_form"",2"
+"T4-0909,IDENTIFICATION,asr_noise,simple,""эм, как завут этаго морской конек"",typo_like,3"
+"T4-0910,SIZE,typo_noise,hard,""слушай, аон большой? тюлень"",""asr_like, typo_like"",1"
+"T4-0911,REACTION,punctuation_noise,simple,ВАУ!!! ПРЯМ КЛАСС!!!!?,""punct_noise, short_form, typo_like"",1"
+"T4-0912,FOOD,asr_noise,simple,""эм, этат морской конек что кушает!!"",punct_noise,3"
+"T4-0913,CHARACTER,short_child,simple,он кусается!!,""punct_noise, short_form"",1"
+"T4-0914,FOOD,asr_noise,simple,""эм, этот морской каонек что кушает"",typo_like,3"
+"T4-0915,IDENTIFICATION,short_child,simple,кто эта...?,""asr_like, punct_noise, short_form"",2"
+"T4-0916,CHARACTER,mixed_language,hard,""скажите, а скат умный как я pls now!!"",""latin_mix, punct_noise"",2"
+"T4-0917,IDENTIFICATION,short_child,simple,это медуза??!!,""punct_noise, short_form"",1"
+T4-0918,CHARACTER,short_child,hard,он кусается тюлень прям!!,punct_noise,1
+"T4-0919,SIZE,typo_noise,simple,""ой, он агромный??"",""punct_noise, short_form"",1"
+"T4-0920,CHARACTER,short_child,simple,скат добрый!!,""punct_noise, short_form"",2"
+"T4-0921,REACTION,mixed_language,medium,""so cool, этат черепаха so cute! Красиво!"",""latin_mix, typo_like"",2"
+"T4-0922,REACTION,mixed_language,simple,""wow, этот морская звезда so cute!"",latin_mix,2"
+"T4-0923,FOOD,mixed_language,medium,а он вообще хищный please?!!,""latin_mix, punct_noise"",1"
+"T4-0924,IDENTIFICATION,mixed_language,hard,а как зовут этаго лобстер pls honestly!!,""latin_mix, punct_noise, typo_like"",3"
+"T4-0925,CHARACTER,mixed_language,medium,а он играет как-то please?!!,""latin_mix, punct_noise"",2"
+"T4-0926,CHARACTER,mixed_language,medium,а он играет как-то please??,""latin_mix, punct_noise"",2"
+"T4-0927,SIZE,mixed_language,simple,он прям здоровенный??,""punct_noise, short_form"",1"
+"T4-0928,REACTION,mixed_language,medium,""very beautiful, этот медуза прям wow!! Прям вау!"",""latin_mix, punct_noise, typo_like"",2"
+T4-0929,IDENTIFICATION,typo_noise,simple,а это што за кит??,punct_noise,2
+"T4-0930,REACTION,punctuation_noise,medium,УХ ТЫ!!!1! КАКОЙ КРАСИВЫЙ??!! Это мило!,""punct_noise, typo_like"",1"
+"T4-0931,CHARACTER,typo_noise,simple,аон играет как-то,""asr_like, typo_like"",1"
+T4-0932,CHARACTER,short_child,hard,добрый морская звезда скажи!!,punct_noise,2
+T4-0933,IDENTIFICATION,asr_noise,hard,ну что за ш тука дельфин!!,punct_noise,1
+"T4-0934,FOOD,mixed_language,medium,""эм, он кушае рыбок please?"",""latin_mix, typo_like"",2"
+"T4-0935,REACTION,mixed_language,simple,""super, этот скат so cute!!"",""latin_mix, punct_noise"",2"
+"T4-0936,IDENTIFICATION,mixed_language,medium,""ой, как его зовут please??!!"",""latin_mix, punct_noise"",3"
+T4-0937,CHARACTER,asr_noise,hard,он добрый краб,short_form,3
+"T4-0938,SIZE,typo_noise,simple,""скажите, сом больше меня?!!"",punct_noise,1"
+"T4-0939,CHARACTER,mixed_language,hard,""эм, этот акула игривый pls honestly"",latin_mix,2"
+T4-0940,REACTION,short_child,medium,красиво как думаешь?,short_form,2
+"T4-0941,SIZE,mixed_language,simple,он прям здоровенный??!!,""punct_noise, short_form"",1"
+"T4-0942,SIZE,typo_noise,hard,""скажите, этат черепаха балшой креветка!!"",punct_noise,2"
+"T4-0943,IDENTIFICATION,typo_noise,medium,ну это что за морской каонёк эээ!!,""punct_noise, typo_like"",2"
+"T4-0944,IDENTIFICATION,typo_noise,hard,kto эта краб!!,""asr_like, latin_mix, punct_noise, short_form"",2"
+T4-0945,CHARACTER,asr_noise,simple,этот скат игривый,short_form,2
+T4-0946,IDENTIFICATION,short_child,hard,дельфин это дельфин щас!!,punct_noise,2
+"T4-0947,FOOD,mixed_language,hard,""слушай, etoт кит what кушает pls honestly?"",latin_mix,2"
+T4-0948,FOOD,short_child,hard,рыбок ест морской каонёк или нет,typo_like,3
+"T4-0949,FOOD,typo_noise,simple,""эм, этот морской каонёк что кушаит"",typo_like,2"
+"T4-0950,FOOD,typo_noise,simple,""мне кажется, он ест рыбок?!!"",punct_noise,3"
+T4-0951,IDENTIFICATION,short_child,hard,как называется лобстер да!!?,punct_noise,2
+T4-0952,SIZE,typo_noise,hard,а этот лобстер маленький?? скат,punct_noise,4
+"T4-0953,CHARACTER,asr_noise,simple,""эм, осьминог вредный!!"",""punct_noise, short_form"",1"
+"T4-0954,FOOD,mixed_language,simple,""мне кажется, он вообще что eat??"",""latin_mix, punct_noise"",1"
+T4-0955,SIZE,typo_noise,simple,ну скат крупный,short_form,1
+T4-0956,FOOD,short_child,simple,рыбок ест?,short_form,2
+"T4-0957,REACTION,mixed_language,medium,""super, этат кит очень nice! Это мило!"",""latin_mix, typo_like"",2"
+T4-0958,IDENTIFICATION,mixed_language,hard,а это што за морская звезда pls now,latin_mix,2
+"T4-0959,CHARACTER,asr_noise,simple,""скажите, сом м ожет укусить!!"",punct_noise,1"
+T4-0960,SIZE,short_child,medium,осьминог крупный как думаешь??!!,punct_noise,2
+"T4-0961,SIZE,typo_noise,hard,""ой, аон агромный? морской конёк"",""asr_like, typo_like"",2"
+"T4-0962,FOOD,typo_noise,hard,""мне кажется, медуза чем питается?? черепаха"",punct_noise,1"
+"T4-0963,FOOD,asr_noise,medium,а аон кушает рыбок ага!!,""asr_like, punct_noise, typo_like"",2"
+"T4-0964,IDENTIFICATION,short_child,simple,кто это...?!!,""punct_noise, short_form"",2"
+T4-0965,IDENTIFICATION,typo_noise,medium,что эта за штука просто,asr_like,1
+T4-0966,CHARACTER,short_child,medium,сом злой или нет!!,punct_noise,1
+"T4-0967,FOOD,typo_noise,simple,""мне кажется, он ест рыбок??"",punct_noise,3"
+"T4-0968,CHARACTER,mixed_language,simple,""мне кажется, он спокойный??"",punct_noise,1"
+"T4-0969,REACTION,mixed_language,simple,""so cool, этот краб beautiful!!"",""latin_mix, punct_noise"",2"
+"T4-0970,SIZE,short_child,medium,огромный или нет!!,""punct_noise, short_form"",1"
+T4-0971,SIZE,short_child,hard,маленький лобстер да?,short_form,2
+T4-0972,CHARACTER,mixed_language,simple,этат скат игривый?,short_form,1
+"T4-0973,SIZE,asr_noise,simple,""эм, этат морской конек маленький!!"",punct_noise,3"
+"T4-0974,SIZE,typo_noise,medium,""слушай, лобстер крупный?? мне"",punct_noise,1"
+"T4-0975,CHARACTER,mixed_language,medium,""скажите, он спокойный please??"",""latin_mix, punct_noise"",1"
+T4-0976,SIZE,short_child,medium,большой прям!?,short_form,1
+"T4-0977,CHARACTER,asr_noise,hard,""ой , он добрый морской конёк?!!"",punct_noise,4"
+"T4-0978,FOOD,short_child,medium,кого кушает скажи...?,""punct_noise, short_form"",1"
+"T4-0979,FOOD,mixed_language,medium,аон ест рыбок please?!!,""asr_like, latin_mix, punct_noise, typo_like"",2"
+"T4-0980,CHARACTER,mixed_language,medium,""мне кажется, этат дельфин kind или злой please??"",""latin_mix, punct_noise"",1"
+"T4-0981,FOOD,asr_noise,simple,""скажите, сом ч ем питается?!!"",punct_noise,1"
+T4-0982,CHARACTER,typo_noise,medium,а он умный? ага!!,punct_noise,1
+"T4-0983,SIZE,typo_noise,simple,""ой, он агромный?!!"",""punct_noise, short_form"",1"
+"T4-0984,IDENTIFICATION,short_child,medium,это кто наверно??,""punct_noise, short_form"",2"
+"T4-0985,FOOD,asr_noise,medium,""скажите, кушае рыбок просто?"",typo_like,1"
+"T4-0986,IDENTIFICATION,mixed_language,simple,""слушай, как его name??"",""latin_mix, punct_noise"",2"
+"T4-0987,IDENTIFICATION,short_child,medium,тюлень это вообще??,""punct_noise, short_form"",1"
+T4-0988,SIZE,typo_noise,medium,ну этот сом большой просто!!,punct_noise,3
+T4-0989,FOOD,mixed_language,simple,ну он вообще what ест?,latin_mix,2
+"T4-0990,SIZE,asr_noise,simple,""скажите, прям большой!!"",""punct_noise, short_form"",1"
+"T4-0991,IDENTIFICATION,typo_noise,medium,""скажите, эта осьминог или кто эээ?"",asr_like,3"
+T4-0992,SIZE,typo_noise,simple,ну он огромный?,short_form,2
+"T4-0993,CHARACTER,typo_noise,hard,""слушай, он играет как-то?? акула"",punct_noise,3"
+"T4-0994,REACTION,mixed_language,medium,""very beautiful, этот сом beautiful! Мне нравится!"",""latin_mix, typo_like"",2"
+"T4-0995,SIZE,typo_noise,medium,""эм, он большой ну!!"",punct_noise,2"
+"T4-0996,CHARACTER,mixed_language,hard,""ой, он kind pls fast"",latin_mix,1"
+"T4-0997,IDENTIFICATION,mixed_language,hard,""listen, eto морской конёк или kto pls quick"",""latin_mix, typo_like"",2"
+"T4-0998,IDENTIFICATION,asr_noise,hard,""ой, к то эта морской каонёк"",""asr_like, typo_like"",2"
+"T4-0999,REACTION,mixed_language,simple,""amazing, etoт лобстер очень nice!"",latin_mix,1"
+"T4-1000,REACTION,punctuation_noise,hard,КЛАСС!!!??! МОРСКОЙ КОНЁК!!! морской конёк или нет,""punct_noise, typo_like"",2"

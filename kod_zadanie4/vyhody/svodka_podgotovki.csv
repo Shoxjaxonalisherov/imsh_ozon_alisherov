@@ -1,0 +1,8 @@
+﻿pokazatel,znachenie
+vocab_size,115
+kontekst,125
+baza_obuch,1071
+baza_valid,189
+lora_vsego,798
+lora_obuch,678
+lora_valid,120

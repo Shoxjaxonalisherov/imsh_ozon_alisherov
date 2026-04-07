@@ -1,0 +1,8 @@
+{
+  "base_val_loss_na_lora_valid": 3.4592,
+  "lora_val_loss_na_lora_valid": 3.5354,
+  "avg_domain_score_final_dataset": 1.75,
+  "avg_distortion_features_per_row": 1.526,
+  "exact_duplicates_after_filter": 0,
+  "final_rows": 1000
+}

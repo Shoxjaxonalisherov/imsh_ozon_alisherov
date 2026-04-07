@@ -1,0 +1,19 @@
+{
+  "arhitektura": "Compact decoder-only transformer",
+  "sloi": 1,
+  "golovy": 4,
+  "embedding": 32,
+  "kontekst": 125,
+  "slovar": 115,
+  "parametry_bazy_vsego": 24243,
+  "parametry_modeli_s_lora": 24755,
+  "parametry_lora_obuchaemye": 512,
+  "dolya_lora_v_proc": 2.07,
+  "lora_rank": 4,
+  "lora_alpha": 8,
+  "target_moduli": [
+    "q_proj",
+    "v_proj"
+  ],
+  "ustroystvo": "cpu"
+}
